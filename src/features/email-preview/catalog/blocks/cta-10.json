@@ -16,7 +16,7 @@
           22
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "7jMLgLOa",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p style=\"text-align:center\"><strong><span style=\"color:#FFB16F;font-size:12px\">SEP</span></strong><br /><strong><span style=\"color:#FFFFFF;font-size:26px\">24</span></strong></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#E4E4E7;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">SEP</span></strong><br /><strong><span style=\"color:#FAFAFA;font-size:26px\">24</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -74,7 +74,7 @@
               {
                 "id": "mjGqHLSN",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFFFFF;font-size:22px\">Workshop starts at 10:00.</span></strong><br /><span style=\"color:#FFD9B8;font-size:13px\">12 seats remain · calendar invite included</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#FAFAFA;font-size:22px\">Workshop starts at 10:00.</span></strong><br /><span style=\"color:#D4D4D8;font-size:13px\">12 seats remain · calendar invite included</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -105,14 +105,14 @@
               {
                 "id": "3tJayKJE",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Register</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Register</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

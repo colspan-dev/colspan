@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -34,15 +34,9 @@
             "id": "kXBedgEX",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 0,
-                "topRight": 0,
-                "bottomRight": 0,
-                "bottomLeft": 0
-              },
               "width": 7,
               "height": 72
             },
@@ -50,7 +44,7 @@
               {
                 "id": "pSqq6Gis",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:rgb(255, 255, 255);font-size:56px\"><strong>!</strong></span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#18181B;font-size:56px\"><strong>!</strong></span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -80,7 +74,7 @@
               {
                 "id": "F1qoqtVq",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">PAYMENT NEEDS ATTENTION</span></strong></p><p><strong><span style=\"font-size:30px\">We couldn’t renew your plan.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Your workspace remains active until 12 August.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">PAYMENT NEEDS ATTENTION</span></strong></p><p><strong><span style=\"font-size:30px\">We couldn’t renew your plan.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Your workspace remains active until 12 August.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -130,16 +124,17 @@
                   16
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
-              "width": 62
+              "width": 62,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -173,7 +168,7 @@
                       {
                         "id": "a5p6Dedq",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"color:#7A6558;font-size:13px\">Card</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"color:#52525B;font-size:13px\">Card</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -204,7 +199,7 @@
                       {
                         "id": "uryO6D3K",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span><span style=\"color:#1F1712;font-size:13px\">Visa ···· 2048</span></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span><span style=\"color:#18181B;font-size:13px\">Visa ···· 2048</span></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -256,7 +251,7 @@
                       {
                         "id": "WfjwF-UR",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"color:#7A6558;font-size:13px\">Amount due</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"color:#52525B;font-size:13px\">Amount due</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -287,7 +282,7 @@
                       {
                         "id": "_KcdbAHM",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><strong><span style=\"color:#1F1712;font-size:13px\">$24.00</span></strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><strong><span style=\"color:#18181B;font-size:13px\">$24.00</span></strong></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -339,7 +334,7 @@
                       {
                         "id": "4Br8l3Dn",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"color:#7A6558;font-size:13px\">Next attempt</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"color:#52525B;font-size:13px\">Next attempt</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -370,7 +365,7 @@
                       {
                         "id": "HebCqYZb",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span><span style=\"color:#1F1712;font-size:13px\">8 August</span></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span><span style=\"color:#18181B;font-size:13px\">8 August</span></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -406,14 +401,14 @@
               {
                 "id": "iUzNL0qf",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Update payment</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Update payment</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

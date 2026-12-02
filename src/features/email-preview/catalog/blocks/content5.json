@@ -41,16 +41,17 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -77,9 +78,9 @@
                       {
                         "id": "oXjspwGA",
                         "type": "image",
-                        "src": "img/catalog/products/travel-mug.png",
+                        "src": "img/catalog/monochrome/presenters/travel-mug-presenter.png",
                         "link": "https://colspan.dev/read",
-                        "alt": "Orange travel mug",
+                        "alt": "Presenter holding a stainless steel travel mug",
                         "width": 110,
                         "spacing": {
                           "padding": [
@@ -132,7 +133,7 @@
                       {
                         "id": "CDVXqxUj",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">A better daily<br />ritual</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">Three minutes on the object that quietly improved the morning.</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">A better daily<br />ritual</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">Three minutes on the object that quietly improved the morning.</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -166,16 +167,17 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -202,9 +204,9 @@
                       {
                         "id": "x4t9OjZa",
                         "type": "image",
-                        "src": "img/catalog/devices/gamepad.png",
+                        "src": "img/catalog/monochrome/devices/gamepad.png",
                         "link": "https://colspan.dev/read",
-                        "alt": "Orange game controller",
+                        "alt": "Game controller",
                         "width": 150,
                         "spacing": {
                           "padding": [
@@ -257,7 +259,7 @@
                       {
                         "id": "4RoalX-C",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">Play without<br />friction</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">What good controls teach us about clear interaction.</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">Play without<br />friction</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">What good controls teach us about clear interaction.</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -291,16 +293,17 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -327,9 +330,9 @@
                       {
                         "id": "WTACQUmp",
                         "type": "image",
-                        "src": "img/catalog/fashion-travel/tote-bag.png",
+                        "src": "img/catalog/monochrome/fashion-travel/tote-bag.png",
                         "link": "https://colspan.dev/read",
-                        "alt": "Orange tote bag",
+                        "alt": "Tote bag",
                         "width": 130,
                         "spacing": {
                           "padding": [
@@ -382,7 +385,7 @@
                       {
                         "id": "-GOgtYo1",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">Carry only the<br />useful</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">A short guide to editing the everyday kit.</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:18px\">Carry only the<br />useful</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">A short guide to editing the everyday kit.</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,

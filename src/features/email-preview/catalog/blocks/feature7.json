@@ -30,7 +30,7 @@
               32
             ]
           },
-          "backgroundColor": "#1F1712",
+          "backgroundColor": "#18181B",
           "hiddenOnMobile": false,
           "collapseOnMobile": true,
           "gap": 16,
@@ -57,7 +57,7 @@
               {
                 "id": "PfVfez8T",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFB16F;font-size:13px\">FEATURE SPOTLIGHT</span></strong></p><p><strong><span style=\"color:#FFFFFF;font-size:34px\">The tree stays visible while the message changes.</span></strong></p><p><span style=\"color:#FFD9B8;font-size:14px\">A focused capability with enough context to explain why it matters.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FEATURE SPOTLIGHT</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:34px\">The tree stays visible while the message changes.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:14px\">A focused capability with enough context to explain why it matters.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -76,14 +76,14 @@
               {
                 "id": "wDtgpfcV",
                 "type": "button",
-                "value": "<span style=\"color:#1F1712;font-size:15px\">See the editor</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">See the editor</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FFFFFF",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -119,24 +119,25 @@
                   0
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 38
+              "width": 38,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "mu7prwhQ",
                 "type": "image",
-                "src": "img/catalog/devices/mechanical-keyboard.png",
+                "src": "img/catalog/monochrome/devices/mechanical-keyboard.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange mechanical keyboard",
+                "alt": "Mechanical keyboard",
                 "spacing": {
                   "padding": [
                     0,
@@ -188,7 +189,7 @@
               {
                 "id": "pPDzrwdI",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:18px\">Select precisely</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Block, row, cell or atom.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:18px\">Select precisely</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Block, row, cell or atom.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -219,7 +220,7 @@
               {
                 "id": "_5AcZGDd",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:18px\">Edit locally</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Change only the intended layer.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:18px\">Edit locally</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Change only the intended layer.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -250,7 +251,7 @@
               {
                 "id": "Dg1KJr_S",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:18px\">Review clearly</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Keep the whole email in context.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:18px\">Review clearly</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Keep the whole email in context.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

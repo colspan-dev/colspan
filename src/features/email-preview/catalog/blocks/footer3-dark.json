@@ -16,7 +16,7 @@
           35
         ]
       },
-      "backgroundColor": "#222222"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -253,7 +253,7 @@
               {
                 "id": "4Wgc0GIV",
                 "type": "text",
-                "value": "<div style=\"color:#AAAAAA\"><p style=\"text-align:center\"><span style=\"font-size:14px;color:rgb(170, 170, 170)\">500 Howard Street San Francisco, CA 94105<br /><u><a href=\"https://example.com\" style=\"color:rgb(170, 170, 170)\">hello@example.com</a></u></span></p></div>",
+                "value": "<div style=\"color:#C4C4CC\"><p style=\"text-align:center\"><span style=\"font-size:14px;color:#C4C4CC\">500 Howard Street San Francisco, CA 94105<br /><u><a href=\"https://example.com\" style=\"color:#C4C4CC\">hello@example.com</a></u></span></p></div>",
                 "spacing": {
                   "margin": [
                     0,
@@ -337,7 +337,7 @@
                       {
                         "id": "HV4c9BWr",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FFFFFF;font-size:14px\">Update preferences</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Update preferences</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -368,7 +368,7 @@
                       {
                         "id": "D6RU2jhw",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FFFFFF;font-size:14px\">Unsubscribe</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Unsubscribe</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -399,7 +399,7 @@
                       {
                         "id": "uRUdGSJM",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FFFFFF;font-size:14px\">Policies</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Policies</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

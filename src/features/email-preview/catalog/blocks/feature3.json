@@ -41,17 +41,11 @@
                   16
                 ]
               },
-              "backgroundColor": "transparent",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "backgroundImage": {
-                "url": "img/catalog/backgrounds/gradient-ribbons.png",
+                "url": "img/catalog/monochrome/backgrounds/ribbed-glass-light.png",
                 "repeat": "no-repeat",
                 "size": "cover",
                 "position": "center"
@@ -62,9 +56,9 @@
               {
                 "id": "zuB8-I3P",
                 "type": "image",
-                "src": "img/catalog/devices/vr-headset-kit.png",
+                "src": "img/catalog/monochrome/devices/vr-headset-kit.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange virtual reality headset kit",
+                "alt": "Virtual reality headset kit",
                 "width": 245,
                 "spacing": {
                   "padding": [
@@ -87,22 +81,23 @@
             "id": "xlF46-Jv",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#1F1712",
+              "backgroundColor": "#18181B",
               "verticalAlign": "middle",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 52
+              "width": 52,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#3F3F46"
+                }
+              }
             },
             "children": [
               {
                 "id": "NlZ9_EtI",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFB16F;font-size:12px\">01 / SYSTEM</span></strong></p><p><strong><span style=\"color:#FFFFFF;font-size:24px\">Structure before styling.</span></strong></p><p><span style=\"color:#FFD9B8;font-size:13px\">Rows, cells and atoms stay explicit while the visual layer changes.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">01 / SYSTEM</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:24px\">Structure before styling.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:13px\">Rows, cells and atoms stay explicit while the visual layer changes.</span></p></div>",
                 "spacing": {
                   "padding": [
                     20,
@@ -152,22 +147,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "zgfcMbAG",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:12px\">02 / CONTROL</span></strong></p><p><strong><span style=\"font-size:21px\">Tune the hierarchy.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:13px\">Adjust spacing, alignment and emphasis without hiding the underlying tree.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">02 / CONTROL</span></strong></p><p><strong><span style=\"font-size:21px\">Tune the hierarchy.</span></strong></p><p><span style=\"color:#3F3F46;font-size:13px\">Adjust spacing, alignment and emphasis without hiding the underlying tree.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -196,22 +192,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "N15GSkl_",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">03 / OUTPUT</span></strong></p><p><strong><span style=\"font-size:21px\">Keep the contract.</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Preview, persistence and export work from the same versioned structure.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">03 / OUTPUT</span></strong></p><p><strong><span style=\"font-size:21px\">Keep the contract.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Preview, persistence and export work from the same versioned structure.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

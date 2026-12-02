@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -41,24 +41,25 @@
                   8
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 38
+              "width": 38,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "K28m_4W8",
                 "type": "image",
-                "src": "img/catalog/presenters/skincare-presenter.png",
+                "src": "img/catalog/monochrome/presenters/skincare-presenter.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Presenter holding an orange skincare bottle",
+                "alt": "Presenter holding a skincare bottle",
                 "width": 205,
                 "spacing": {
                   "padding": [
@@ -97,7 +98,7 @@
               {
                 "id": "hahnW7Uy",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:38px\">“</span></strong></p><p><strong><span style=\"font-size:27px\">The message finally sounds like the people who made it.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">A single testimonial with enough space for a real point of view.</span></p><p><strong>Amelia Reed</strong><br /><span style=\"color:#7A6558;font-size:13px\">Brand director, North Studio</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:38px\">“</span></strong></p><p><strong><span style=\"font-size:27px\">The message finally sounds like the people who made it.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">A single testimonial with enough space for a real point of view.</span></p><p><strong>Amelia Reed</strong><br /><span style=\"color:#52525B;font-size:13px\">Brand director, North Studio</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

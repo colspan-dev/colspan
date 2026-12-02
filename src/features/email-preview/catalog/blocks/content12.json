@@ -16,7 +16,7 @@
           34
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "bjUKZoxb",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">FIELD INTERVIEW / 04</span></strong></p><p><strong><span style=\"font-size:32px\">The demonstration that changed the conversation.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FIELD INTERVIEW / 04</span></strong></p><p><strong><span style=\"font-size:32px\">The demonstration that changed the conversation.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,7 +61,7 @@
               {
                 "id": "802cbyGw",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -105,18 +105,12 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 28,
               "backgroundImage": {
-                "url": "img/catalog/backgrounds/gradient-ribbons.png",
+                "url": "img/catalog/monochrome/backgrounds/ribbed-glass-light.png",
                 "repeat": "no-repeat",
                 "size": "cover",
                 "position": "right"
@@ -126,9 +120,9 @@
               {
                 "id": "9hbB8hrl",
                 "type": "image",
-                "src": "img/catalog/presenters/beverage-can-presenter.png",
+                "src": "img/catalog/monochrome/presenters/beverage-can-presenter.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Presenter demonstrating an orange beverage can",
+                "alt": "Presenter demonstrating a beverage can",
                 "width": 165,
                 "spacing": {
                   "padding": [
@@ -167,7 +161,7 @@
               {
                 "id": "sLzuaCZI",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:19px\">Start with the object, then explain the choice.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Maya placed the can in view before describing the redesign. That small sequence gave the audience something concrete to inspect while the reasoning unfolded.</span></p><p><span style=\"color:#7A6558;font-size:14px\">The result felt less like a pitch and more like a useful working note.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:19px\">Start with the object, then explain the choice.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Alex placed the can in view before describing the redesign. That small sequence gave the audience something concrete to inspect while the reasoning unfolded.</span></p><p><span style=\"color:#52525B;font-size:14px\">The result felt less like a pitch and more like a useful working note.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -186,14 +180,14 @@
               {
                 "id": "LvDfmDtF",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:14px\">Read the interview</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:14px\">Read the interview</span>",
                 "link": "https://colspan.dev/read",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   12,
@@ -229,22 +223,23 @@
                   16
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 24
+              "width": 24,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "e6MnQrQX",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:12px\">KEY DETAIL</span></strong></p><p><strong><span style=\"font-size:21px\">Show first.<br />Explain second.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:13px\">A compact takeaway separated from the main narrative.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">KEY DETAIL</span></strong></p><p><strong><span style=\"font-size:21px\">Show first.<br />Explain second.</span></strong></p><p><span style=\"color:#3F3F46;font-size:13px\">A compact takeaway separated from the main narrative.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

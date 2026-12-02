@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -41,24 +41,25 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 20,
-                "topRight": 20,
-                "bottomRight": 20,
-                "bottomLeft": 20
-              },
-              "width": 48
+              "width": 48,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "w1pLk6HC",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/check-in-suitcase.png",
+                "src": "img/catalog/monochrome/fashion-travel/check-in-suitcase.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange hard-shell check-in suitcase",
+                "alt": "Hard-shell check-in suitcase",
                 "width": 280,
                 "spacing": {
                   "padding": [
@@ -97,7 +98,7 @@
               {
                 "id": "AdUv8E3G",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">CHECK-IN / 72 L</span></strong></p><p><strong><span style=\"font-size:34px\">The long-week suitcase.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Hard shell · quiet wheels · compression divider</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">CHECK-IN / 72 L</span></strong></p><p><strong><span style=\"font-size:34px\">The long-week suitcase.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Hard shell · quiet wheels · compression divider</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -116,7 +117,7 @@
               {
                 "id": "8HChozU3",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -136,7 +137,7 @@
               {
                 "id": "NsQhjZxf",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><span style=\"color:#7A6558;font-size:13px\">Sand / Orange</span><br /><strong><span style=\"font-size:29px\">$189</span></strong> <span style=\"color:#FF6B00;font-size:13px\">FREE SHIPPING</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><span style=\"color:#52525B;font-size:13px\">Graphite / Silver</span><br /><strong><span style=\"font-size:29px\">$189</span></strong> <span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FREE SHIPPING</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -155,14 +156,14 @@
               {
                 "id": "LNx_EYfF",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Choose this case</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Choose this case</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

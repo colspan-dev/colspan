@@ -42,7 +42,7 @@
               {
                 "id": "DzK_Pze9",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">SIDE BY SIDE</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Choose the sound that fits the room.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SIDE BY SIDE</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Choose the sound that fits the room.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,24 +92,25 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "ZBtYrfDy",
                 "type": "image",
-                "src": "img/catalog/products/headphones.png",
+                "src": "img/catalog/monochrome/presenters/headphones-presenter.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange over-ear headphones",
+                "alt": "Presenter holding Focus Headphones",
                 "spacing": {
                   "padding": [
                     0,
@@ -124,12 +125,13 @@
                     0
                   ]
                 },
-                "height": 150
+                "height": 209,
+                "width": 174
               },
               {
                 "id": "RQDhG_ub",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:22px\">Focus Headphones</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">Private listening<br />32-hour battery<br />Fold-flat design</span></p><p style=\"text-align:center\"><strong><span style=\"font-size:24px\">$159</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:22px\">Focus Headphones</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">Private listening<br />32-hour battery<br />Fold-flat design</span></p><p style=\"text-align:center\"><strong><span style=\"font-size:24px\">$159</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     12,
@@ -148,14 +150,14 @@
               {
                 "id": "0CwAnutE",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Choose headphones</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Choose headphones</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -191,24 +193,25 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "KECX4VY-",
                 "type": "image",
-                "src": "img/catalog/products/wireless-speaker.png",
+                "src": "img/catalog/monochrome/presenters/speaker-presenter.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange wireless speaker",
+                "alt": "Presenter holding the Room Speaker",
                 "spacing": {
                   "padding": [
                     0,
@@ -223,12 +226,13 @@
                     0
                   ]
                 },
-                "height": 150
+                "height": 209,
+                "width": 156
               },
               {
                 "id": "DqeHT-Wb",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:22px\">Room Speaker</span></strong></p><p style=\"text-align:center\"><span style=\"color:#5A2B0A;font-size:13px\">Shared listening<br />18-hour battery<br />Room-filling sound</span></p><p style=\"text-align:center\"><strong><span style=\"font-size:24px\">$119</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:22px\">Room Speaker</span></strong></p><p style=\"text-align:center\"><span style=\"color:#3F3F46;font-size:13px\">Shared listening<br />18-hour battery<br />Room-filling sound</span></p><p style=\"text-align:center\"><strong><span style=\"font-size:24px\">$119</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     12,
@@ -247,14 +251,14 @@
               {
                 "id": "dm0Aa1hU",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Choose speaker</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Choose speaker</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

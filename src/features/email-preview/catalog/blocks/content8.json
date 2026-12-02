@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF3E6"
+      "backgroundColor": "#F4F4F5"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "7v_ir1ty",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">PACKING CHECKLIST</span></strong></p><p><strong><span style=\"font-size:31px\">Five decisions before the door closes.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">PACKING CHECKLIST</span></strong></p><p><strong><span style=\"font-size:31px\">Five decisions before the door closes.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -62,7 +62,7 @@
               {
                 "id": "0hzFeZWU",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -82,7 +82,7 @@
               {
                 "id": "E-_oBgGj",
                 "type": "text",
-                "value": "<div style=\"color:#5A2B0A\"><p><strong>✓ Keep one layer within reach</strong></p><p><strong>✓ Separate work from charging</strong></p><p><strong>✓ Leave room for the return trip</strong></p><p><strong>✓ Put the fragile piece in the center</strong></p><p><strong>✓ Photograph the final arrangement</strong></p></div>",
+                "value": "<div style=\"color:#3F3F46\"><p><strong>✓ Keep one layer within reach</strong></p><p><strong>✓ Separate work from charging</strong></p><p><strong>✓ Leave room for the return trip</strong></p><p><strong>✓ Put the fragile piece in the center</strong></p><p><strong>✓ Photograph the final arrangement</strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -111,24 +111,25 @@
                   12
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 40
+              "width": 40,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "DSjLoABi",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/carry-on-suitcase.png",
+                "src": "img/catalog/monochrome/fashion-travel/carry-on-suitcase.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Orange carry-on suitcase",
+                "alt": "Carry-on suitcase",
                 "width": 210,
                 "spacing": {
                   "padding": [

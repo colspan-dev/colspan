@@ -16,7 +16,14 @@
           24
         ]
       },
-      "backgroundColor": "#FFFFFF"
+      "backgroundColor": "#FFFFFF",
+      "border": {
+        "bottom": {
+          "width": 1,
+          "style": "solid",
+          "color": "#E4E4E7"
+        }
+      }
     },
     "rows": [
       {
@@ -43,7 +50,7 @@
                 "type": "image",
                 "src": "img/system/logos/logo-black.png",
                 "link": "https://example.com",
-                "alt": "Some alt",
+                "alt": "Colspan",
                 "width": 150,
                 "spacing": {
                   "margin": [
@@ -97,7 +104,7 @@
                       {
                         "id": "nVwOt20D",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#222222;font-size:16px\">Specs</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Specs</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -128,7 +135,7 @@
                       {
                         "id": "DoAIJ-eE",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#222222;font-size:16px\">Feature</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Feature</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -159,7 +166,7 @@
                       {
                         "id": "-xFIM8i7",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#222222;font-size:16px\">Price</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Price</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

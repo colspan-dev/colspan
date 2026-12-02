@@ -42,7 +42,7 @@
               {
                 "id": "iIdp_GCJ",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">NEW THIS WEEK</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Three arrivals, three different jobs.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">NEW THIS WEEK</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Three arrivals, three different jobs.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,16 +92,17 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -129,21 +130,22 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 190
+                      "height": 190,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "oyMqgRM_",
                         "type": "image",
-                        "src": "img/catalog/fashion-travel/bomber-jacket.png",
+                        "src": "img/catalog/monochrome/fashion-travel/bomber-jacket.png",
                         "link": "https://colspan.dev/features",
-                        "alt": "Orange bomber jacket",
+                        "alt": "Bomber jacket",
                         "width": 165,
                         "spacing": {
                           "padding": [
@@ -194,22 +196,23 @@
                           10
                         ]
                       },
-                      "backgroundColor": "#FFF3E6",
+                      "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 160
+                      "height": 160,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "VxBLBM01",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Transit Bomber</strong></span></p><p style=\"text-align:center\"><span style=\"color:rgb(122, 101, 88);font-size:12px\">Lightweight shell</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$128</strong></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Transit Bomber</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:12px\">Lightweight shell</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$128</strong></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -259,29 +262,30 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#FFF3E6",
+                      "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 68
+                      "height": 68,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "lWm1fpIg",
                         "type": "button",
-                        "value": "<span style=\"color:#FFFFFF;font-size:15px\">View jacket</span>",
+                        "value": "<span style=\"color:#FAFAFA;font-size:15px\">View jacket</span>",
                         "link": "https://colspan.dev/start",
-                        "backgroundColor": "#FF6B00",
+                        "backgroundColor": "#18181B",
                         "borderRadius": {
-                          "topLeft": 10,
-                          "topRight": 10,
-                          "bottomRight": 10,
-                          "bottomLeft": 10
+                          "topLeft": 0,
+                          "topRight": 0,
+                          "bottomRight": 0,
+                          "bottomLeft": 0
                         },
                         "padding": [
                           13,
@@ -322,16 +326,17 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -359,21 +364,22 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 190
+                      "height": 190,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "qcwDuT7B",
                         "type": "image",
-                        "src": "img/catalog/devices/handheld-console.png",
+                        "src": "img/catalog/monochrome/devices/handheld-console.png",
                         "link": "https://colspan.dev/features",
-                        "alt": "Orange handheld game console",
+                        "alt": "Handheld game console",
                         "width": 165,
                         "spacing": {
                           "padding": [
@@ -424,22 +430,23 @@
                           10
                         ]
                       },
-                      "backgroundColor": "#FFD9B8",
+                      "backgroundColor": "#E4E4E7",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 160
+                      "height": 160,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "BQj8ihmS",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Pocket Console</strong></span></p><p style=\"text-align:center\"><span style=\"color:rgb(122, 101, 88);font-size:12px\">256 GB · OLED</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$249</strong></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Pocket Console</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">256 GB · OLED</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$249</strong></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -489,29 +496,30 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#FFD9B8",
+                      "backgroundColor": "#E4E4E7",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 68
+                      "height": 68,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "MvSx77Ej",
                         "type": "button",
-                        "value": "<span style=\"color:#FFFFFF;font-size:15px\">View console</span>",
+                        "value": "<span style=\"color:#FAFAFA;font-size:15px\">View console</span>",
                         "link": "https://colspan.dev/start",
-                        "backgroundColor": "#FF6B00",
+                        "backgroundColor": "#18181B",
                         "borderRadius": {
-                          "topLeft": 10,
-                          "topRight": 10,
-                          "bottomRight": 10,
-                          "bottomLeft": 10
+                          "topLeft": 0,
+                          "topRight": 0,
+                          "bottomRight": 0,
+                          "bottomLeft": 0
                         },
                         "padding": [
                           13,
@@ -552,16 +560,17 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
@@ -589,21 +598,22 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 190
+                      "height": 190,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "vwefrL4K",
                         "type": "image",
-                        "src": "img/catalog/products/skincare-bottle.png",
+                        "src": "img/catalog/monochrome/products/skincare-bottle.png",
                         "link": "https://colspan.dev/features",
-                        "alt": "Orange skincare pump bottle",
+                        "alt": "Skincare pump bottle",
                         "width": 135,
                         "spacing": {
                           "padding": [
@@ -654,22 +664,23 @@
                           10
                         ]
                       },
-                      "backgroundColor": "#FFF3E6",
+                      "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 160
+                      "height": 160,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "ildOMnJC",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Daily Skincare</strong></span></p><p style=\"text-align:center\"><span style=\"color:rgb(122, 101, 88);font-size:12px\">50 ml · fragrance free</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$42</strong></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"font-size:20px\"><strong>Daily Skincare</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:12px\">50 ml · fragrance free</span></p><p style=\"text-align:center\"><span style=\"font-size:21px\"><strong>$42</strong></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -719,29 +730,30 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#FFF3E6",
+                      "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      },
-                      "height": 68
+                      "height": 68,
+                      "border": {
+                        "top": {
+                          "width": 1,
+                          "style": "solid",
+                          "color": "#D4D4D8"
+                        }
+                      }
                     },
                     "children": [
                       {
                         "id": "a8Payt2f",
                         "type": "button",
-                        "value": "<span style=\"color:#FFFFFF;font-size:15px\">View serum</span>",
+                        "value": "<span style=\"color:#FAFAFA;font-size:15px\">View serum</span>",
                         "link": "https://colspan.dev/start",
-                        "backgroundColor": "#FF6B00",
+                        "backgroundColor": "#18181B",
                         "borderRadius": {
-                          "topLeft": 10,
-                          "topRight": 10,
-                          "bottomRight": 10,
-                          "bottomLeft": 10
+                          "topLeft": 0,
+                          "topRight": 0,
+                          "bottomRight": 0,
+                          "bottomLeft": 0
                         },
                         "padding": [
                           13,

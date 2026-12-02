@@ -16,7 +16,7 @@
           44
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "h7acjiWh",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">EDITOR'S NOTE / 01</span></strong></p><p><strong><span style=\"font-size:38px\">The useful part starts before the big idea.</span></strong></p><p><span style=\"color:#7A6558;font-size:17px\">A text-first opening for a point of view, announcement or thoughtful introduction.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">EDITOR'S NOTE / 01</span></strong></p><p><strong><span style=\"font-size:38px\">The useful part starts before the big idea.</span></strong></p><p><span style=\"color:#52525B;font-size:17px\">A text-first opening for a point of view, announcement or thoughtful introduction.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,7 +61,7 @@
               {
                 "id": "SXzqGnaq",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -107,7 +107,7 @@
               {
                 "id": "F__w2E_S",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:16px\">Start with context</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Explain what changed and why the reader should care now.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:16px\">Start with context</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Explain what changed and why the reader should care now.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -138,7 +138,7 @@
               {
                 "id": "9QyWJNb_",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:16px\">End with direction</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Give the next section a clear promise instead of another headline.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:16px\">End with direction</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Give the next section a clear promise instead of another headline.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

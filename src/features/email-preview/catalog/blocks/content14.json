@@ -16,7 +16,7 @@
           58
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "bbg6_Yki",
                 "type": "text",
-                "value": "<div style=\"color:#7A6558\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:34px\">“</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:21px\">The strongest improvement was not a new feature. It was finally having a starting point the whole team understood.</span></p></div>",
+                "value": "<div style=\"color:#52525B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:34px\">“</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:21px\">The strongest improvement was not a new feature. It was finally having a starting point the whole team understood.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,16 +61,10 @@
               {
                 "id": "l-vQiJ27",
                 "type": "image",
-                "src": "img/catalog/avatars/beverage-can-presenter-avatar.png",
+                "src": "img/catalog/monochrome/avatars/beverage-can-presenter-avatar.png",
                 "link": "https://colspan.dev/authors",
                 "alt": "Portrait of customer Alex Morgan",
                 "width": 104,
-                "borderRadius": {
-                  "topLeft": 999,
-                  "topRight": 999,
-                  "bottomRight": 999,
-                  "bottomLeft": 999
-                },
                 "spacing": {
                   "padding": [
                     0,
@@ -89,7 +83,7 @@
               {
                 "id": "kRYtW9Ix",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:23px\">Alex Morgan</span></strong><br /><span style=\"color:#FF6B00;font-size:15px\">Customer experience lead</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:23px\">Alex Morgan</span></strong><br /><span style=\"color:#3F3F46;font-size:15px\">Customer experience lead</span></p></div>",
                 "spacing": {
                   "padding": [
                     18,

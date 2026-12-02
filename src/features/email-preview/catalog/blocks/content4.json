@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF3E6"
+      "backgroundColor": "#F4F4F5"
     },
     "rows": [
       {
@@ -50,7 +50,7 @@
               {
                 "id": "RHZkxc3v",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">BEHIND THE SETUP</span></strong></p><p><strong><span style=\"font-size:30px\">Small tools can change the rhythm of a room.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">A mirrored article start for reviews, interviews and product-led editorial.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">BEHIND THE SETUP</span></strong></p><p><strong><span style=\"font-size:30px\">Small tools can change the rhythm of a room.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">A mirrored article start for reviews, interviews and product-led editorial.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -69,14 +69,14 @@
               {
                 "id": "_kO98m3H",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:14px\">See the setup</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:14px\">See the setup</span>",
                 "link": "https://colspan.dev/read",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   12,
@@ -115,21 +115,22 @@
               "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 42
+              "width": 42,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "mO-3-790",
                 "type": "image",
-                "src": "img/catalog/devices/webcam.png",
+                "src": "img/catalog/monochrome/devices/webcam.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Compact orange webcam",
+                "alt": "Compact webcam",
                 "width": 220,
                 "spacing": {
                   "padding": [

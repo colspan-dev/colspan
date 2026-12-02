@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "m7EZZkv6",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">THE WEEKEND KIT</span></strong></p><p><strong><span style=\"font-size:31px\">Three pieces. One lighter departure.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE WEEKEND KIT</span></strong></p><p><strong><span style=\"font-size:31px\">Three pieces. One lighter departure.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,24 +92,25 @@
                   8
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 20
+              "width": 20,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "dltZDY0n",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/carry-on-suitcase.png",
+                "src": "img/catalog/monochrome/fashion-travel/carry-on-suitcase.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange carry-on suitcase",
+                "alt": "Carry-on suitcase",
                 "width": 145,
                 "spacing": {
                   "padding": [
@@ -139,24 +140,25 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 20
+              "width": 20,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "ZgTnP1TC",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/weekend-duffel.png",
+                "src": "img/catalog/monochrome/fashion-travel/weekend-duffel.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange weekend duffel bag",
+                "alt": "Weekend duffel bag",
                 "width": 145,
                 "spacing": {
                   "padding": [
@@ -186,24 +188,25 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 20
+              "width": 20,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "ZPM7q_9F",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/tote-bag.png",
+                "src": "img/catalog/monochrome/fashion-travel/tote-bag.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange tote bag",
+                "alt": "Tote bag",
                 "width": 145,
                 "spacing": {
                   "padding": [
@@ -242,7 +245,7 @@
               {
                 "id": "KTq5wxOY",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">SAVE $42 AS A SET</span></strong></p><p><strong><span style=\"font-size:25px\">Carry-on + duffel + tote</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Sand / Orange · ships together</span></p><p><strong><span style=\"font-size:27px\">$248</span></strong> <span style=\"color:#7A6558;text-decoration:line-through\">$290</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">SAVE $42 AS A SET</span></strong></p><p><strong><span style=\"font-size:25px\">Carry-on + duffel + tote</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Graphite / Silver · ships together</span></p><p><strong><span style=\"font-size:27px\">$248</span></strong> <span style=\"color:#52525B;text-decoration:line-through\">$290</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -261,14 +264,14 @@
               {
                 "id": "amQc5NUe",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Add the kit</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Add the kit</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

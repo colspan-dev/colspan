@@ -16,7 +16,7 @@
           28
         ]
       },
-      "backgroundColor": "#FF6B00"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "sMKaQTzi",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:23px\">Ready to make the next send count?</span></strong></p><p><span style=\"color:#5A2B0A;font-size:14px\">A compact prompt for one high-priority action.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"font-size:23px\">Ready to make the next send count?</span></strong></p><p><span style=\"color:#E4E4E7;font-size:14px\">A compact prompt for one high-priority action.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -74,14 +74,14 @@
               {
                 "id": "OZAbBBTE",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Start now</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Start now</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

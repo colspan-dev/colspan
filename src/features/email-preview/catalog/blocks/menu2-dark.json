@@ -16,7 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#222222"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
                 "type": "image",
                 "src": "img/system/logos/logo-white.png",
                 "link": "https://example.com",
-                "alt": "Some alt",
+                "alt": "Colspan",
                 "width": 150,
                 "spacing": {
                   "margin": [
@@ -63,7 +63,7 @@
               {
                 "id": "71K07j7s",
                 "type": "divider",
-                "color": "#DDDDDD",
+                "color": "#52525B",
                 "height": 1,
                 "spacing": {
                   "margin": [
@@ -117,7 +117,7 @@
                       {
                         "id": "3DBZJF2Y",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Specs</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Specs</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -148,7 +148,7 @@
                       {
                         "id": "sOi8oHrX",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Feature</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Feature</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -179,7 +179,7 @@
                       {
                         "id": "NkQuJmfD",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Price</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Price</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

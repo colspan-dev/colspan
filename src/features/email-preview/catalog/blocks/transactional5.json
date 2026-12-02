@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -34,23 +34,24 @@
             "id": "geLXjHJ_",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 25,
-              "height": 138
+              "height": 138,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "iAIbf0lw",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:42px\">24</span></strong><br><span style=\"color:#5A2B0A;font-size:13px\">SEPTEMBER</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:42px\">24</span></strong><br><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SEPTEMBER</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -81,7 +82,7 @@
               {
                 "id": "wrXDHKIF",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">BOOKING CONFIRMED</span></strong></p><p><strong><span style=\"font-size:29px\">Product systems workshop</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Thursday · 10:00–11:30 AM<br>Online · Room opens 15 minutes early</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">BOOKING CONFIRMED</span></strong></p><p><strong><span style=\"font-size:29px\">Product systems workshop</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Thursday · 10:00–11:30 AM<br>Online · Room opens 15 minutes early</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -110,22 +111,23 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 24
+              "width": 24,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "U6_VGmuF",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:11px\">BOOKING ID</span><br><strong><span style=\"font-size:18px\">WS-4821</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px;font-family:Courier New, monospace;letter-spacing:0.04em\">BOOKING ID</span><br><strong><span style=\"font-size:18px\">WS-4821</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -144,14 +146,14 @@
               {
                 "id": "l5MqKRKI",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Add to calendar</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Add to calendar</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

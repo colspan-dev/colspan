@@ -16,7 +16,7 @@
           22
         ]
       },
-      "backgroundColor": "#FFD9B8"
+      "backgroundColor": "#E4E4E7"
     },
     "rows": [
       {
@@ -34,22 +34,23 @@
             "id": "kb9uH45T",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#1F1712",
+              "backgroundColor": "#18181B",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
-              "width": 18
+              "width": 18,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#3F3F46"
+                }
+              }
             },
             "children": [
               {
                 "id": "IYjxIqzS",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p style=\"text-align:center\"><strong><span style=\"color:#FFFFFF;font-size:12px\">07</span></strong><br /><span style=\"color:#FFD9B8;font-size:11px\">LEFT TODAY</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#FAFAFA;font-size:12px\">07</span></strong><br /><span style=\"color:#D4D4D8;font-size:11px;font-family:Courier New, monospace;letter-spacing:0.04em\">LEFT TODAY</span></p></div>",
                 "spacing": {
                   "padding": [
                     14,
@@ -80,7 +81,7 @@
               {
                 "id": "YC4Yo_-d",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:23px\">Almost gone, not forgotten.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:13px\">Get one short availability reminder before the batch closes.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:23px\">Almost gone, not forgotten.</span></strong></p><p><span style=\"color:#3F3F46;font-size:13px\">Get one short availability reminder before the batch closes.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -111,14 +112,14 @@
               {
                 "id": "ZgRYVo3F",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Remind me</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Remind me</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

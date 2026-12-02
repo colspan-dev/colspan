@@ -41,24 +41,25 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
-              "width": 42
+              "width": 42,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "irhC7Rig",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/city-backpack.png",
+                "src": "img/catalog/monochrome/fashion-travel/city-backpack.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Orange city backpack",
+                "alt": "City backpack",
                 "width": 230,
                 "spacing": {
                   "padding": [
@@ -97,7 +98,7 @@
               {
                 "id": "vfWePPfl",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">CITY NOTES</span></strong></p><p><strong><span style=\"font-size:30px\">The everyday carry became the everyday system.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">Use a media-left story when the object opens the narrative and the copy explains the meaning.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">CITY NOTES</span></strong></p><p><strong><span style=\"font-size:30px\">The everyday carry became the everyday system.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">Use a media-left story when the object opens the narrative and the copy explains the meaning.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -116,14 +117,14 @@
               {
                 "id": "rBFV3ZBA",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:14px\">Continue reading</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:14px\">Continue reading</span>",
                 "link": "https://colspan.dev/read",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   12,

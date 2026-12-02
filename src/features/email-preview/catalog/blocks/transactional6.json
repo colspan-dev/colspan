@@ -16,7 +16,7 @@
           58
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "FaXd6YW5",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FFB16F;font-size:13px\">SECURITY REQUEST</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#FFFFFF;font-size:32px\">Reset your password.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#FFD9B8;font-size:14px\">We received a request to update the password for maya@example.com. This link expires in 30 minutes.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SECURITY REQUEST</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#FAFAFA;font-size:32px\">Reset your password.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#D4D4D8;font-size:14px\">We received a request to update the password for maya@example.com. This link expires in 30 minutes.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -93,14 +93,14 @@
               {
                 "id": "jen7UgoI",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Choose a new password</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Choose a new password</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -158,7 +158,7 @@
               {
                 "id": "g7sUPOE8",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#A88976;font-size:12px\">If you didn’t request this, you can safely ignore this message. Your password will stay unchanged.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><span style=\"color:#C4C4CC;font-size:12px\">If you didn’t request this, you can safely ignore this message. Your password will stay unchanged.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

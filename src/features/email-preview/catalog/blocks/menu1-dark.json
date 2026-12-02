@@ -16,7 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#222222"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
                 "type": "image",
                 "src": "img/system/logos/logo-white.png",
                 "link": "https://example.com",
-                "alt": "Some alt",
+                "alt": "Colspan",
                 "width": 150,
                 "spacing": {
                   "margin": [
@@ -108,7 +108,7 @@
                       {
                         "id": "6UKHhzFm",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Specs</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Specs</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -139,7 +139,7 @@
                       {
                         "id": "fItF-scn",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Feature</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Feature</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -170,7 +170,7 @@
                       {
                         "id": "qXDSdRDz",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FFFFFF;font-size:16px\">Price</span></a></p>",
+                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Price</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

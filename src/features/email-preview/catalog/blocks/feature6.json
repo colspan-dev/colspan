@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "XtwCHrMd",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">CAPABILITY MAP</span></strong></p><p><strong><span style=\"font-size:31px\">Four parts, one editing model.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">CAPABILITY MAP</span></strong></p><p><strong><span style=\"font-size:31px\">Four parts, one editing model.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,22 +92,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "MWIwIzdG",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">COMPOSE</span></strong></p><p><strong><span style=\"font-size:21px\">Reusable block library</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Start from a useful position rather than a completed campaign.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">COMPOSE</span></strong></p><p><strong><span style=\"font-size:21px\">Reusable block library</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Start from a useful position rather than a completed campaign.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -136,22 +137,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "HpBN9vJV",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:12px\">REFINE</span></strong></p><p><strong><span style=\"font-size:21px\">Explicit content tree</span></strong></p><p><span style=\"color:#5A2B0A;font-size:13px\">Move from block to atom without losing the surrounding structure.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">REFINE</span></strong></p><p><strong><span style=\"font-size:21px\">Explicit content tree</span></strong></p><p><span style=\"color:#3F3F46;font-size:13px\">Move from block to atom without losing the surrounding structure.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -201,22 +203,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "AGjqRs6M",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:12px\">REVIEW</span></strong></p><p><strong><span style=\"font-size:21px\">Desktop and mobile preview</span></strong></p><p><span style=\"color:#5A2B0A;font-size:13px\">Check hierarchy and stacking before the message leaves the editor.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">REVIEW</span></strong></p><p><strong><span style=\"font-size:21px\">Desktop and mobile preview</span></strong></p><p><span style=\"color:#3F3F46;font-size:13px\">Check hierarchy and stacking before the message leaves the editor.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -245,22 +248,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 50
+              "width": 50,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "AThJ6Cr_",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">DELIVER</span></strong></p><p><strong><span style=\"font-size:21px\">JSON and HTML output</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Keep the versioned source and the email-ready result connected.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">DELIVER</span></strong></p><p><strong><span style=\"font-size:21px\">JSON and HTML output</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Keep the versioned source and the email-ready result connected.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

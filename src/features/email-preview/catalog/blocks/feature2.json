@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "PinD_6Z_",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">BUILT INTO THE WORKFLOW</span></strong></p><p><strong><span style=\"font-size:31px\">Follow the work, not the chrome.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">BUILT INTO THE WORKFLOW</span></strong></p><p><strong><span style=\"font-size:31px\">Follow the work, not the chrome.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,22 +92,23 @@
                   8
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
-              "width": 14
+              "width": 14,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "6amALi6n",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p style=\"text-align:center\"><strong><span style=\"color:#FFFFFF;font-size:24px\">01</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:24px\">01</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -138,7 +139,7 @@
               {
                 "id": "uFmY7N8b",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:21px\">Choose a proven starting point.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Begin from a reusable block instead of a finished campaign theme.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:21px\">Choose a proven starting point.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Begin from a reusable block instead of a finished campaign theme.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -188,22 +189,23 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
-              "width": 14
+              "width": 14,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "nNgd2jrB",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#5A2B0A;font-size:24px\">02</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:24px\">02</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -234,7 +236,7 @@
               {
                 "id": "rBYNjlS4",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:21px\">Refine the useful layer.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Change copy, media and hierarchy while the email-safe structure stays visible.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:21px\">Refine the useful layer.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Change copy, media and hierarchy while the email-safe structure stays visible.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -277,22 +279,23 @@
                   8
                 ]
               },
-              "backgroundColor": "#1F1712",
+              "backgroundColor": "#18181B",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
-              "width": 14
+              "width": 14,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#3F3F46"
+                }
+              }
             },
             "children": [
               {
                 "id": "rz99e6-n",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p style=\"text-align:center\"><strong><span style=\"color:#FFFFFF;font-size:24px\">03</span></strong></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#FAFAFA;font-size:24px\">03</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -323,7 +326,7 @@
               {
                 "id": "0Xb5Uo9r",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:21px\">Export what you reviewed.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Carry the same structure from editor preview into JSON and final HTML.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:21px\">Export what you reviewed.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Carry the same structure from editor preview into JSON and final HTML.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

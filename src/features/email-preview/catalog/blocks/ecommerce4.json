@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -43,16 +43,10 @@
               {
                 "id": "01wa3S7E",
                 "type": "image",
-                "src": "img/catalog/avatars/sneaker-presenter-avatar.png",
+                "src": "img/catalog/monochrome/avatars/sneaker-presenter-avatar.png",
                 "link": "https://colspan.dev/features",
                 "alt": "Portrait of collection curator Lena Park",
                 "width": 94,
-                "borderRadius": {
-                  "topLeft": 999,
-                  "topRight": 999,
-                  "bottomRight": 999,
-                  "bottomLeft": 999
-                },
                 "spacing": {
                   "padding": [
                     0,
@@ -83,7 +77,7 @@
               {
                 "id": "ULzXEh65",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">LENA’S WEEKEND PICKS</span></strong></p><p><strong><span style=\"font-size:29px\">Two small upgrades I keep recommending.</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Curated by Lena Park · product editor</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">LENA’S WEEKEND PICKS</span></strong></p><p><strong><span style=\"font-size:29px\">Two small upgrades I keep recommending.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Curated by Lena Park · product editor</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -133,25 +127,26 @@
                   12
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 34,
-              "height": 150
+              "height": 150,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "KZN4JpOJ",
                 "type": "image",
-                "src": "img/catalog/products/sneaker.png",
+                "src": "img/catalog/monochrome/products/sneaker.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange and cream lifestyle sneaker",
+                "alt": "Lifestyle sneaker",
                 "width": 180,
                 "spacing": {
                   "padding": [
@@ -183,7 +178,7 @@
               {
                 "id": "aRGaoXZO",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Weekend Pair</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Soft landing · everyday sole</span></p><p><strong><span style=\"font-size:22px\">$89</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Weekend Pair</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Soft landing · everyday sole</span></p><p><strong><span style=\"font-size:22px\">$89</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -202,14 +197,14 @@
               {
                 "id": "wFHjLpL6",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Shop the pair</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Shop the pair</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -259,25 +254,26 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 34,
-              "height": 150
+              "height": 150,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "Qp4ljJeV",
                 "type": "image",
-                "src": "img/catalog/products/beverage-can.png",
+                "src": "img/catalog/monochrome/products/beverage-can.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange sparkling beverage can",
+                "alt": "Sparkling beverage can",
                 "width": 96,
                 "spacing": {
                   "padding": [
@@ -309,7 +305,7 @@
               {
                 "id": "y57T2Wkb",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Citrus Six-Pack</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Dry finish · low sugar</span></p><p><strong><span style=\"font-size:22px\">$18</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Citrus Six-Pack</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Dry finish · low sugar</span></p><p><strong><span style=\"font-size:22px\">$18</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -328,14 +324,14 @@
               {
                 "id": "9RC_0NgS",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Add the pack</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Add the pack</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

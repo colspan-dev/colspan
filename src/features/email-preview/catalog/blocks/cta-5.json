@@ -43,16 +43,10 @@
               {
                 "id": "5xqvujCw",
                 "type": "image",
-                "src": "img/catalog/avatars/speaker-presenter-avatar.png",
+                "src": "img/catalog/monochrome/avatars/speaker-presenter-avatar.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Portrait of live session host Maya Chen",
+                "alt": "Portrait of live session host Maya Freeman",
                 "width": 78,
-                "borderRadius": {
-                  "topLeft": 999,
-                  "topRight": 999,
-                  "bottomRight": 999,
-                  "bottomLeft": 999
-                },
                 "spacing": {
                   "padding": [
                     0,
@@ -83,7 +77,7 @@
               {
                 "id": "BNwrrlq7",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">OFFICE HOURS · 20 MIN</span></strong></p><p><strong><span style=\"font-size:23px\">Bring one question. Leave with a next step.</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Hosted by Maya Chen · Thursday at 14:00</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">OFFICE HOURS · 20 MIN</span></strong></p><p><strong><span style=\"font-size:23px\">Bring one question. Leave with a next step.</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Hosted by Maya Freeman · Thursday at 14:00</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -114,14 +108,14 @@
               {
                 "id": "rDbZF-WK",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Save a seat</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Save a seat</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

@@ -16,7 +16,7 @@
           38
         ]
       },
-      "backgroundColor": "#FF6B00"
+      "backgroundColor": "#FAFAFA"
     },
     "rows": [
       {
@@ -27,7 +27,14 @@
           "hiddenOnMobile": false,
           "collapseOnMobile": true,
           "gap": 0,
-          "widthMode": "fill"
+          "widthMode": "fill",
+          "border": {
+            "bottom": {
+              "width": 1,
+              "style": "solid",
+              "color": "#D4D4D8"
+            }
+          }
         },
         "cells": [
           {
@@ -42,7 +49,7 @@
               {
                 "id": "ddaBopcy",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:13px\">INDEPENDENT NOTES ON USEFUL THINGS</span></strong></p><p><strong><span style=\"font-size:56px\">FIELD / NOTES</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">INDEPENDENT NOTES ON USEFUL THINGS</span></strong></p><p><strong><span style=\"font-size:56px\">FIELD / NOTES</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,7 +68,7 @@
               {
                 "id": "3hcmSkIL",
                 "type": "divider",
-                "color": "#5A2B0A",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -107,7 +114,7 @@
               {
                 "id": "qJfNrUJ3",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Issue 08</span></strong><br /><span style=\"color:#5A2B0A;font-size:13px\">SEPTEMBER · 6 MIN READ</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Issue 08</span></strong><br /><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SEPTEMBER · 6 MIN READ</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -138,7 +145,7 @@
               {
                 "id": "Dr82ex7P",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:28px\">A clearer way to choose what stays.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:15px\">Stories about products, habits and the small decisions that shape everyday work.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:28px\">A clearer way to choose what stays.</span></strong></p><p><span style=\"color:#3F3F46;font-size:15px\">Stories about products, habits and the small decisions that shape everyday work.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
