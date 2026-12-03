@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "meta": {
+    "id": "tpl_embed_example",
+    "title": "Sample email",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "editor": {
+    "general": {
+      "padding": [
+        24,
+        0,
+        24,
+        0
+      ],
+      "background": {
+        "color": "#F5F5F5",
+        "image": "",
+        "repeat": "no-repeat",
+        "size": "cover",
+        "position": "center"
+      },
+      "font": "Arial",
+      "previewText": ""
+    }
+  },
+  "canvas": {
+    "components": [
+      {
+        "id": "example1",
+        "version": 1,
+        "block": {
+          "id": "block123",
+          "label": "Welcome",
+          "settings": {
+            "spacing": {
+              "padding": [
+                30,
+                35,
+                30,
+                35
+              ]
+            },
+            "backgroundColor": "#FFFFFF"
+          },
+          "rows": [
+            {
+              "id": "row12345",
+              "type": "row",
+              "settings": {
+                "spacing": {},
+                "backgroundColor": "transparent",
+                "hiddenOnMobile": false,
+                "collapseOnMobile": true,
+                "gap": 0,
+                "widthMode": "fill"
+              },
+              "cells": [
+                {
+                  "id": "cell1234",
+                  "settings": {
+                    "spacing": {},
+                    "backgroundColor": "transparent",
+                    "hiddenOnMobile": false,
+                    "verticalAlign": "top",
+                    "horizontalAlign": "left"
+                  },
+                  "children": [
+                    {
+                      "id": "text1234",
+                      "type": "text",
+                      "value": "<div style=\"color:#111827\"><p>Welcome to your first email.</p><p>Edit this text and save the draft in the host.</p></div>",
+                      "widthMode": "hug",
+                      "paragraphSpacing": 0,
+                      "spacing": {
+                        "margin": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

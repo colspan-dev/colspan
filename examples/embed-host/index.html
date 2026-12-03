@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colspan embed example</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: #24292f;
+      background: #f5f6f7;
+    }
+
+    body {
+      max-width: 100rem;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1rem; }
+
+    button, textarea { font: inherit; }
+
+    button {
+      padding: .35rem .7rem;
+      border: 1px solid #b1b8c0;
+      border-radius: .35rem;
+      color: inherit;
+      background: #fff;
+    }
+
+    button:enabled { cursor: pointer; }
+    button:disabled { opacity: .5; }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+
+    #status { min-height: 1.5em; }
+    #status[data-error="true"] { color: #9c2020; }
+
+    iframe, textarea {
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
+      border: 1px solid #d0d5da;
+      border-radius: .35rem;
+      background: #fff;
+    }
+
+    iframe { height: max(42rem, 80vh); }
+
+    textarea {
+      min-height: 8rem;
+      margin: .5rem 0;
+      padding: .75rem;
+      font-family: ui-monospace, monospace;
+      font-size: .85rem;
+    }
+
+    #message-log {
+      padding-left: 1.5rem;
+      overflow-wrap: anywhere;
+      font: .85rem/1.5 ui-monospace, monospace;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Colspan embed example</h1>
+    <div class="actions">
+      <button id="open-a" disabled>Open email A</button>
+      <button id="open-b" disabled>Open email B</button>
+      <button id="save" disabled>Save JSON</button>
+      <button id="export" disabled>Export HTML</button>
+      <button id="retry" hidden>Reconnect</button>
+    </div>
+    <p>Current email <strong id="active-email">—</strong></p>
+    <p id="status" role="status">Connecting to the editor…</p>
+    <div id="editor"></div>
+
+    <section>
+      <h2><label for="html-output">Exported email HTML</label></h2>
+      <textarea id="html-output" readonly spellcheck="false"></textarea>
+      <button id="copy" disabled>Copy HTML</button>
+    </section>
+    <details>
+      <summary>Message log</summary>
+      <ol id="message-log"></ol>
+    </details>
+  </main>
+
+  <script type="module">
+    const editorUrl = new URL('http://localhost:4173/')
+    const editorOrigin = editorUrl.origin
+    const namespace = 'colspan-embed'
+    const version = 1
+    const readyTimeoutMs = 10_000
+    const commandTimeoutMs = 10_000
+    const sampleTimeoutMs = 10_000
+    const emails = {
+      emailA: { title: 'Email A', storageKey: 'colspan.embed-example.emailA' },
+      emailB: { title: 'Email B', storageKey: 'colspan.embed-example.emailB' },
+    }
+    const errorCodes = ['INVALID_TEMPLATE', 'INVALID_REQUEST', 'UNKNOWN_COMMAND', 'INTERNAL_ERROR']
+
+    const editor = document.querySelector('#editor')
+    const openA = document.querySelector('#open-a')
+    const openB = document.querySelector('#open-b')
+    const save = document.querySelector('#save')
+    const exportButton = document.querySelector('#export')
+    const retry = document.querySelector('#retry')
+    const status = document.querySelector('#status')
+    const activeEmailLabel = document.querySelector('#active-email')
+    const htmlOutput = document.querySelector('#html-output')
+    const copy = document.querySelector('#copy')
+    const messageLog = document.querySelector('#message-log')
+
+    let iframe
+    let readyTimer
+    let ready = false
+    let busy = false
+    let pending
+    let activeEmail
+    let requestSequence = 0
+    let generation = 0
+    let sessionController = new AbortController()
+
+    function render() {
+      openA.disabled = openB.disabled = !ready || busy
+      save.disabled = exportButton.disabled = !ready || busy || !activeEmail
+      copy.disabled = busy || !htmlOutput.value
+      activeEmailLabel.textContent = emails[activeEmail]?.title ?? '—'
+    }
+
+    function showStatus(message, error = false) {
+      status.textContent = message
+      status.dataset.error = String(error)
+    }
+
+    function log(direction, type, requestId, result) {
+      const row = document.createElement('li')
+      row.textContent = [direction, type, requestId, result].filter(Boolean).join(' · ')
+      messageLog.append(row)
+      if (messageLog.children.length > 30)
+        messageLog.firstElementChild.remove()
+    }
+
+    function invalidateSession(error) {
+      generation += 1
+      sessionController.abort()
+      sessionController = new AbortController()
+      busy = false
+      activeEmail = undefined
+      htmlOutput.value = ''
+      if (pending) {
+        clearTimeout(pending.timer)
+        pending.reject(error)
+        pending = undefined
+      }
+    }
+
+    function connectionFailed(error) {
+      clearTimeout(readyTimer)
+      readyTimer = undefined
+      ready = false
+      invalidateSession(error)
+      retry.hidden = false
+      showStatus(error.message, true)
+      render()
+    }
+
+    function connect(targetOrigin = location.origin) {
+      ready = false
+      invalidateSession(new Error('The editor connection was replaced.'))
+      retry.hidden = true
+      showStatus('Connecting to the editor…')
+      render()
+
+      const url = new URL(editorUrl)
+      url.searchParams.set('embed', '1')
+      url.searchParams.set('targetOrigin', targetOrigin)
+
+      iframe = document.createElement('iframe')
+      iframe.title = 'Colspan email editor'
+      readyTimer = setTimeout(() => {
+        connectionFailed(new Error('The editor did not become ready. Check the editor URL, allowed host origin, and server.'))
+      }, readyTimeoutMs)
+      iframe.src = url.href
+      editor.replaceChildren(iframe)
+    }
+
+    function isObject(value) {
+      return value !== null && typeof value === 'object' && !Array.isArray(value)
+    }
+
+    function resultIsValid(data, command) {
+      if (data.ok === false) {
+        return isObject(data.error)
+          && errorCodes.includes(data.error.code)
+          && typeof data.error.message === 'string'
+          && (data.error.issues === undefined || Array.isArray(data.error.issues))
+      }
+
+      if (data.ok !== true || !isObject(data.payload))
+        return false
+      if (command === 'exportHtml')
+        return typeof data.payload.html === 'string' && data.payload.html.length > 0
+      if (command === 'loadTemplate')
+        return Object.keys(data.payload).length === 0
+
+      const { template, json } = data.payload
+      if (!isObject(template) || template.version !== 1 || typeof template.meta?.id !== 'string'
+        || !isObject(template.editor?.general) || !Array.isArray(template.canvas?.components)
+        || typeof json !== 'string') {
+        return false
+      }
+      try {
+        return JSON.stringify(JSON.parse(json)) === JSON.stringify(template)
+      }
+      catch {
+        return false
+      }
+    }
+
+    window.addEventListener('message', (event) => {
+      if (event.origin !== editorOrigin || event.source !== iframe?.contentWindow)
+        return
+      const data = event.data
+      if (!isObject(data) || data.namespace !== namespace || data.version !== version)
+        return
+
+      if (data.type === 'ready' && (ready || readyTimer !== undefined)) {
+        const reloaded = ready
+        if (reloaded)
+          invalidateSession(new Error('The editor reloaded.'))
+        clearTimeout(readyTimer)
+        readyTimer = undefined
+        ready = true
+        showStatus(reloaded ? 'Editor reloaded. Open an email again.' : 'Editor connected. Open an email to start.')
+        log('←', 'ready')
+        render()
+        return
+      }
+
+      if (!pending || data.type !== `${pending.command}:result` || data.requestId !== pending.requestId
+        || !resultIsValid(data, pending.command))
+        return
+
+      const { timer, resolve, reject } = pending
+      clearTimeout(timer)
+      pending = undefined
+      log('←', data.type, data.requestId, data.ok ? 'OK' : data.error.code)
+      if (data.ok) {
+        resolve(data.payload)
+      }
+      else {
+        const issues = data.error.issues?.length ?? 0
+        reject(new Error(`${data.error.message} (${data.error.code}${issues ? `, ${issues} validation issues` : ''}).`))
+      }
+    })
+
+    function send(command, payload) {
+      return new Promise((resolve, reject) => {
+        const requestId = `req-${++requestSequence}`
+        const timer = setTimeout(() => {
+          connectionFailed(new Error(`The editor did not respond to ${command}. Reconnect and try again.`))
+        }, commandTimeoutMs)
+        pending = { command, requestId, timer, resolve, reject }
+
+        log('→', command, requestId)
+        try {
+          iframe.contentWindow.postMessage({ namespace, version, type: command, requestId, payload }, editorOrigin)
+        }
+        catch {
+          connectionFailed(new Error('The editor is unreachable. Reconnect and try again.'))
+        }
+      })
+    }
+
+    async function runOperation(message, delay, operation) {
+      if (!ready || busy)
+        return
+
+      const startedIn = generation
+      const isCurrent = () => ready && generation === startedIn
+      busy = true
+      showStatus(message)
+      render()
+      try {
+        if (delay > 0)
+          await new Promise(resolve => setTimeout(resolve, delay))
+        if (isCurrent())
+          await operation(isCurrent)
+      }
+      catch (error) {
+        if (isCurrent())
+          showStatus(error.message, true)
+      }
+      finally {
+        if (isCurrent()) {
+          busy = false
+          render()
+        }
+      }
+    }
+
+    async function readSampleTemplate(title) {
+      const timeout = AbortSignal.timeout(sampleTimeoutMs)
+      const signal = AbortSignal.any([timeout, sessionController.signal])
+      try {
+        const response = await fetch('./sample-template.json', { signal })
+        if (!response.ok)
+          throw new Error()
+
+        const template = await response.json()
+        template.meta.title = title
+        return template
+      }
+      catch {
+        throw new Error(timeout.aborted
+          ? 'Loading the sample template timed out. Try opening the email again.'
+          : 'The sample template could not be loaded.')
+      }
+    }
+
+    function openEmail(emailId, delay = 0) {
+      if (!Object.hasOwn(emails, emailId))
+        return
+      const { storageKey, title } = emails[emailId]
+      return runOperation(`Opening ${title}…`, delay, async (isCurrent) => {
+        const template = localStorage.getItem(storageKey) ?? await readSampleTemplate(title)
+        if (!isCurrent())
+          return
+        await send('loadTemplate', { template })
+        if (!isCurrent())
+          return
+        activeEmail = emailId
+        htmlOutput.value = ''
+        showStatus(`${title} opened.`)
+      })
+    }
+
+    function saveEmail(delay = 0) {
+      const email = emails[activeEmail]
+      if (!email)
+        return
+      return runOperation(`Saving ${email.title}…`, delay, async (isCurrent) => {
+        const { json } = await send('getTemplate', { title: email.title })
+        if (!isCurrent())
+          return
+        localStorage.setItem(email.storageKey, json)
+        showStatus(`${email.title} saved in the host browser.`)
+      })
+    }
+
+    function exportHtml(delay = 0) {
+      if (!activeEmail)
+        return
+      return runOperation('Exporting HTML…', delay, async (isCurrent) => {
+        const { html } = await send('exportHtml')
+        if (!isCurrent())
+          return
+        htmlOutput.value = html
+        showStatus('HTML ready to copy.')
+      })
+    }
+
+    openA.addEventListener('click', () => openEmail('emailA'))
+    openB.addEventListener('click', () => openEmail('emailB'))
+    save.addEventListener('click', () => saveEmail())
+    exportButton.addEventListener('click', () => exportHtml())
+    retry.addEventListener('click', () => connect())
+    copy.addEventListener('click', async () => {
+      const startedIn = generation
+      try {
+        await navigator.clipboard.writeText(htmlOutput.value)
+        if (generation === startedIn)
+          showStatus('HTML copied.')
+      }
+      catch {
+        if (generation === startedIn) {
+          htmlOutput.focus()
+          htmlOutput.select()
+          showStatus('HTML selected. Press Ctrl/Cmd+C to copy.')
+        }
+      }
+    })
+
+    window.embedExample = Object.freeze({
+      open: openEmail,
+      save: saveEmail,
+      exportHtml,
+      loadInvalid: (delay = 0) => runOperation('Sending invalid JSON…', delay, () =>
+        send('loadTemplate', { template: '{' })),
+    })
+
+    const targetOrigin = new URLSearchParams(location.search).get('targetOrigin')
+    connect(targetOrigin ?? location.origin)
+  </script>
+</body>
+</html>

@@ -1640,25 +1640,24 @@ export function createTemplateExportPayload(
   }
 }
 
-export function parseTemplateExportPayload(
-  payload: unknown,
-  options: ParseTemplateExportPayloadOptions = {},
-): ParseTemplateExportPayloadResult {
-  const issues: TemplateValidationIssue[] = []
-
-  if (options.raw) {
-    const maxJsonBytes = options.maxJsonBytes || TEMPLATE_MAX_JSON_BYTES
-    const bytes = new TextEncoder().encode(options.raw).length
-    if (bytes > maxJsonBytes) {
-      issues.push({
-        path: '$',
-        message: `JSON is too large. Limit is ${maxJsonBytes} bytes`,
-      })
-
-      return { issues }
+function checkJsonSize(
+  raw: string,
+  options: ParseTemplateExportPayloadOptions,
+): TemplateValidationIssue | undefined {
+  const maxJsonBytes = options.maxJsonBytes || TEMPLATE_MAX_JSON_BYTES
+  if (raw.length > maxJsonBytes || new TextEncoder().encode(raw).length > maxJsonBytes) {
+    return {
+      path: '$',
+      message: `JSON is too large. Limit is ${maxJsonBytes} bytes`,
     }
   }
+}
 
+function validateAndSanitizeTemplate(
+  payload: unknown,
+  options: ParseTemplateExportPayloadOptions,
+): ParseTemplateExportPayloadResult {
+  const issues: TemplateValidationIssue[] = []
   validateTemplatePayload(payload, issues, options)
 
   if (issues.length)
@@ -1670,26 +1669,39 @@ export function parseTemplateExportPayload(
   }
 }
 
+export function parseTemplateExportPayload(
+  payload: unknown,
+  options: ParseTemplateExportPayloadOptions = {},
+): ParseTemplateExportPayloadResult {
+  let raw: string | undefined
+  try {
+    raw = options.raw ?? JSON.stringify(payload)
+  }
+  catch {
+    return { issues: [{ path: '$', message: 'Payload must be serializable as JSON' }] }
+  }
+
+  if (raw !== undefined) {
+    const sizeIssue = checkJsonSize(raw, options)
+    if (sizeIssue)
+      return { issues: [sizeIssue] }
+  }
+
+  return validateAndSanitizeTemplate(payload, options)
+}
+
 export function parseTemplateExportJson(
   raw: string,
   options: Omit<ParseTemplateExportPayloadOptions, 'raw'> = {},
 ): ParseTemplateExportPayloadResult {
-  try {
-    const parsed = JSON.parse(raw)
+  const sizeIssue = checkJsonSize(raw, options)
+  if (sizeIssue)
+    return { issues: [sizeIssue] }
 
-    return parseTemplateExportPayload(parsed, {
-      ...options,
-      raw,
-    })
+  try {
+    return validateAndSanitizeTemplate(JSON.parse(raw), options)
   }
   catch {
-    return {
-      issues: [
-        {
-          path: '$',
-          message: 'Invalid JSON format',
-        },
-      ],
-    }
+    return { issues: [{ path: '$', message: 'Invalid JSON format' }] }
   }
 }

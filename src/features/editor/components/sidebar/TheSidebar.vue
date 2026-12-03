@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import UilListUiAlt from '~icons/uil/list-ui-alt'
 import UilServer from '~icons/uil/server'
-import { useSelection } from '@/features/editor/model'
+import { getEmbedConfig, useSelection } from '@/features/editor/model'
 import BlockLibrary from '../library/BlockLibrary.vue'
 import Tree from '../tree/Tree.vue'
+import EmbedAttributionFooter from './EmbedAttributionFooter.vue'
 
+const { enabled: isEmbed } = getEmbedConfig()
 const { sidebarActiveTab } = useSelection()
 </script>
 
@@ -41,8 +43,17 @@ const { sidebarActiveTab } = useSelection()
         <Tree v-if="sidebarActiveTab === 'tree'" />
       </div>
     </div>
-    <div class="z-10 h-[var(--sidebar-footer-height)] shrink-0 overflow-y-auto bg-background">
+    <div
+      v-if="!isEmbed"
+      class="z-10 h-[var(--sidebar-footer-height)] shrink-0 overflow-y-auto bg-background"
+    >
       <SidebarFooter />
+    </div>
+    <div
+      v-else
+      class="z-20 h-[var(--sidebar-footer-height)] shrink-0 overflow-hidden border-t border-border bg-background"
+    >
+      <EmbedAttributionFooter />
     </div>
   </div>
 </template>

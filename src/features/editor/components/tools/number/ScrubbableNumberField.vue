@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { ScrubbableNumberValue } from './scrubbable-number'
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
+import { getEmbedConfig } from '@/features/editor/model/embed-config'
+import { FINISH_NUMBER_SCRUB_EVENT } from '@/features/editor/model/finish-number-scrub'
 import { cn } from '@/shared/lib/utils'
 import { Input } from '@/shared/ui/input'
 import {
@@ -34,6 +36,7 @@ const emit = defineEmits<{
   'update:modelValue': [value: number | undefined]
 }>()
 
+const { enabled: isEmbed } = getEmbedConfig()
 const editing = ref(false)
 const dragging = ref(false)
 const rootRef = ref<HTMLElement>()
@@ -70,7 +73,11 @@ function normalizedValue(value: number) {
 function beginEditing(event: FocusEvent) {
   editing.value = true
   draft.value = formatScrubbableNumber(props.modelValue, props.precision)
-  requestAnimationFrame(() => (event.currentTarget as HTMLInputElement).select())
+  const input = event.currentTarget as HTMLInputElement
+  requestAnimationFrame(() => {
+    if (editing.value)
+      input.select()
+  })
 }
 
 function commitDraft(event: FocusEvent) {
@@ -117,7 +124,7 @@ function onInputKeydown(event: KeyboardEvent) {
 }
 
 function startDragging(event: PointerEvent) {
-  if (event.button !== 0)
+  if (event.button !== 0 || dragging.value)
     return
   if (event.pointerType === 'touch') {
     focusInput()
@@ -141,10 +148,11 @@ function startDragging(event: PointerEvent) {
   dragTarget = event.currentTarget as HTMLElement
   dragTarget.setPointerCapture(event.pointerId)
   document.addEventListener('keydown', onDocumentKeydown)
+  document.addEventListener(FINISH_NUMBER_SCRUB_EVENT, finishDragging)
 }
 
 function drag(event: PointerEvent) {
-  if (!dragging.value)
+  if (event.pointerId !== dragPointerId)
     return
   event.preventDefault()
   if (Math.abs(event.clientX - dragStartX) < 3)
@@ -176,37 +184,36 @@ function drag(event: PointerEvent) {
   emit('update:modelValue', value)
 }
 
-function restoreDocumentInteraction() {
-  document.documentElement.style.cursor = previousCursor
-  document.documentElement.style.userSelect = previousUserSelect
-}
-
-function stopDragging(event: PointerEvent) {
+function finishDragging() {
   if (!dragging.value)
     return
 
   dragging.value = false
   suppressClick = dragged
-  restoreDocumentInteraction()
-  const target = event.currentTarget as HTMLElement
-  if (target.hasPointerCapture(event.pointerId))
-    target.releasePointerCapture(event.pointerId)
+  document.documentElement.style.cursor = previousCursor
+  document.documentElement.style.userSelect = previousUserSelect
+  if (dragTarget && dragPointerId !== undefined && dragTarget.hasPointerCapture(dragPointerId))
+    dragTarget.releasePointerCapture(dragPointerId)
   document.removeEventListener('keydown', onDocumentKeydown)
+  document.removeEventListener(FINISH_NUMBER_SCRUB_EVENT, finishDragging)
   dragPointerId = undefined
   dragTarget = undefined
+}
+
+function stopDragging(event: PointerEvent) {
+  if (event.pointerId !== dragPointerId)
+    return
+
+  finishDragging()
 }
 
 function cancelDragging() {
   if (!dragging.value)
     return
-  dragging.value = false
+
   emit('update:modelValue', dragStartValue)
-  restoreDocumentInteraction()
-  if (dragTarget && dragPointerId !== undefined && dragTarget.hasPointerCapture(dragPointerId))
-    dragTarget.releasePointerCapture(dragPointerId)
-  document.removeEventListener('keydown', onDocumentKeydown)
-  dragPointerId = undefined
-  dragTarget = undefined
+  finishDragging()
+  suppressClick = false
 }
 
 function onDocumentKeydown(event: KeyboardEvent) {
@@ -227,8 +234,9 @@ function focusInput() {
 }
 
 onBeforeUnmount(() => {
-  if (dragging.value)
-    cancelDragging()
+  if (isEmbed)
+    finishDragging()
+  else cancelDragging()
 })
 </script>
 
