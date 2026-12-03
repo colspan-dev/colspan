@@ -52,7 +52,7 @@ const {
     class="flex items-center justify-between bg-sidebar-accent-foreground px-4 text-secondary"
   >
     <div class="flex items-center">
-      <SvgLogoWhite class="h-6 w-auto" />
+      <SvgLogoWhite class="h-5 w-auto" />
     </div>
     <!-- <div class="flex items-center justify-center gap-4 dark">
       <ButtonGroup>
