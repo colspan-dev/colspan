@@ -37,9 +37,8 @@ import {
     <DropdownMenu>
       <DropdownMenuTrigger as-child>
         <Button
-          variant="ghost"
           size="sm"
-          class="w-full text-muted-foreground hover:text-foreground"
+          class="w-full bg-foreground text-background hover:bg-foreground/90 focus-visible:ring-foreground/30"
         >
           <Heart />
           Support development
