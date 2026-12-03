@@ -1,3 +1,20 @@
+## 0.20.0 (2026-12-03)
+
+### Features
+
+- **embed:** add iframe editor and host example (#79) ([a6f8cae](https://github.com/colspan-dev/colspan/commit/a6f8cae3611f5f6c43d036b39fb9dd3977b991cb))
+
+### Bug Fixes
+
+- **header:** adjust logo size in the editor header ([a53fe35](https://github.com/colspan-dev/colspan/commit/a53fe356c95ad515eeac677616a239b7eb9c56eb))
+- **catalog:** align preset layouts and refresh previews (#82) ([058a206](https://github.com/colspan-dev/colspan/commit/058a206c6daac98de89aed643ab779ae992e74ee))
+- **email:** improve compatibility across clients (#81) ([03e2d30](https://github.com/colspan-dev/colspan/commit/03e2d30710d83d26e26a755a98a97fa022bbe1e9))
+- **editor:** keep text color in the typography row (#80) ([bdae4a6](https://github.com/colspan-dev/colspan/commit/bdae4a6267cd6ec92894864e26b253db2231e285))
+
+### Other
+
+- **project:** add PR checks and clarify licensing (#83) ([be191a9](https://github.com/colspan-dev/colspan/commit/be191a94595d72ae5c649c266b29137e62e8016d))
+
 ## 0.19.0 (2026-12-03)
 
 ### Features
