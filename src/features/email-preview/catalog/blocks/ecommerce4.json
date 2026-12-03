@@ -25,7 +25,7 @@
           "spacing": {},
           "backgroundColor": "transparent",
           "hiddenOnMobile": false,
-          "collapseOnMobile": true,
+          "collapseOnMobile": false,
           "gap": 16,
           "widthMode": "fill"
         },
@@ -36,7 +36,7 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "center",
+              "horizontalAlign": "left",
               "width": 18
             },
             "children": [
@@ -77,7 +77,7 @@
               {
                 "id": "ULzXEh65",
                 "type": "text",
-                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">LENA’S WEEKEND PICKS</span></strong></p><p><strong><span style=\"font-size:29px\">Two small upgrades I keep recommending.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Curated by Lena Park · product editor</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">LENA’S WEEKEND PICKS</span></strong></p><p><strong><span style=\"font-size:24px\">Two small upgrades I keep recommending.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Curated by Lena Park · product editor</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -131,7 +131,7 @@
               "verticalAlign": "middle",
               "horizontalAlign": "center",
               "width": 34,
-              "height": 150
+              "height": 182
             },
             "children": [
               {
@@ -251,7 +251,7 @@
               "verticalAlign": "middle",
               "horizontalAlign": "center",
               "width": 34,
-              "height": 150
+              "height": 182
             },
             "children": [
               {

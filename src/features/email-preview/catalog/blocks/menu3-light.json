@@ -16,14 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#FFFFFF",
-      "border": {
-        "bottom": {
-          "width": 1,
-          "style": "solid",
-          "color": "#E4E4E7"
-        }
-      }
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -51,7 +44,7 @@
                 "src": "img/system/logos/logo-black.png",
                 "link": "https://example.com",
                 "alt": "Colspan",
-                "width": 150,
+                "width": 110,
                 "spacing": {
                   "margin": [
                     0,

@@ -36,9 +36,9 @@
               "spacing": {
                 "padding": [
                   18,
-                  12,
+                  0,
                   18,
-                  12
+                  0
                 ]
               },
               "backgroundColor": "#F4F4F5",
@@ -57,9 +57,9 @@
                 "spacing": {
                   "padding": [
                     0,
+                    12,
                     0,
-                    0,
-                    0
+                    12
                   ],
                   "margin": [
                     0,
@@ -160,9 +160,9 @@
               "spacing": {
                 "padding": [
                   18,
-                  12,
+                  0,
                   18,
-                  12
+                  0
                 ]
               },
               "backgroundColor": "#E4E4E7",
@@ -181,9 +181,9 @@
                 "spacing": {
                   "padding": [
                     0,
+                    12,
                     0,
-                    0,
-                    0
+                    12
                   ],
                   "margin": [
                     0,

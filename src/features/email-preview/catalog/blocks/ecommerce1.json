@@ -87,9 +87,9 @@
               "spacing": {
                 "padding": [
                   22,
-                  18,
+                  10,
                   22,
-                  18
+                  10
                 ]
               },
               "backgroundColor": "#18181B",
@@ -266,7 +266,7 @@
                       {
                         "id": "y8cp7u3B",
                         "type": "text",
-                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">Desk Camera</span></strong><br /><span style=\"color:#52525B;font-size:12px\">4K · auto framing</span><br /><strong><span style=\"font-size:19px\">$89</span></strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">Desk<br />Camera</span></strong><br /><span style=\"color:#52525B;font-size:12px\">4K · auto<br />framing</span><br /><strong><span style=\"font-size:19px\">$89</span></strong></p></div>",
                         "spacing": {
                           "padding": [
                             10,
@@ -326,7 +326,7 @@
                       {
                         "id": "04Wq2EwR",
                         "type": "text",
-                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"font-size:17px\"><strong>City</strong></span><br /><span style=\"font-size:17px\"><strong>Pack</strong></span><br /><span style=\"color:#3F3F46;font-size:12px\">16 L · laptop sleeve</span><br /><span style=\"font-size:19px\"><strong>$74</strong></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"font-size:17px\"><strong>City</strong></span><br /><span style=\"font-size:17px\"><strong>Pack</strong></span><br /><span style=\"color:#3F3F46;font-size:12px\">16 L · laptop<br />sleeve</span><br /><span style=\"font-size:19px\"><strong>$74</strong></span></p></div>",
                         "spacing": {
                           "padding": [
                             10,
@@ -378,7 +378,7 @@
                       },
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
-                      "horizontalAlign": "left",
+                      "horizontalAlign": "center",
                       "width": 100
                     },
                     "children": [

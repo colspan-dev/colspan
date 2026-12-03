@@ -108,14 +108,14 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "right",
+              "horizontalAlign": "left",
               "width": 32
             },
             "children": [
               {
                 "id": "6sHma63z",
                 "type": "text",
-                "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><strong><span style=\"font-size:23px\">$28</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:left\"><strong><span style=\"font-size:23px\">$28</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
