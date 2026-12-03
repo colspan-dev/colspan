@@ -64,18 +64,18 @@
           {
             "id": "C7oDDCnS",
             "settings": {
-              "spacing": {},
+              "spacing": {
+                "padding": [
+                  0,
+                  0,
+                  18,
+                  0
+                ]
+              },
               "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "width": 32,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 32
             },
             "children": [
               {
@@ -125,7 +125,7 @@
                   "margin": [
                     12,
                     12,
-                    18,
+                    0,
                     12
                   ]
                 }

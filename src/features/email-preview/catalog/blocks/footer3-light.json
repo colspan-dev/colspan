@@ -188,14 +188,7 @@
       {
         "id": "9g4pOGxK",
         "settings": {
-          "spacing": {
-            "padding": [
-              0,
-              0,
-              20,
-              0
-            ]
-          },
+          "spacing": {},
           "backgroundColor": "transparent",
           "gap": 0,
           "collapseOnMobile": true,

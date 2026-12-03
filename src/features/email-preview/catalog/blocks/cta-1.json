@@ -16,7 +16,7 @@
           22
         ]
       },
-      "backgroundColor": "#F4F4F5"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -44,14 +44,7 @@
               "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "width": 20,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 20
             },
             "children": [
               {

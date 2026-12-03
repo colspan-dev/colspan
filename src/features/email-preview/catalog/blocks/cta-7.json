@@ -42,9 +42,9 @@
             "settings": {
               "spacing": {
                 "padding": [
+                  102,
                   0,
-                  0,
-                  0,
+                  102,
                   0
                 ]
               },
@@ -57,8 +57,7 @@
                 "size": "cover",
                 "position": "center"
               },
-              "width": 46,
-              "height": 250
+              "width": 46
             },
             "children": [
               {

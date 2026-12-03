@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FAFAFA"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -64,7 +64,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 12
               },
               {
                 "id": "zNC1Guet",
@@ -79,9 +80,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -103,7 +104,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               },
               {
                 "id": "kAEgnww6",
@@ -118,9 +120,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -142,7 +144,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               },
               {
                 "id": "42L7UyhD",
@@ -157,9 +160,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -181,7 +184,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               }
             ]
           },
@@ -199,14 +203,7 @@
               "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "width": 38,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 38
             },
             "children": [
               {

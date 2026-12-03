@@ -75,14 +75,7 @@
               "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "width": 36,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 36
             },
             "children": [
               {
@@ -142,14 +135,7 @@
               "verticalAlign": "middle",
               "horizontalAlign": "center",
               "width": 30,
-              "height": 128,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "height": 128
             },
             "children": [
               {

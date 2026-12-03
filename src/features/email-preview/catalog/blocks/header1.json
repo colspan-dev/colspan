@@ -16,7 +16,7 @@
           38
         ]
       },
-      "backgroundColor": "#FAFAFA"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -27,14 +27,7 @@
           "hiddenOnMobile": false,
           "collapseOnMobile": true,
           "gap": 0,
-          "widthMode": "fill",
-          "border": {
-            "bottom": {
-              "width": 1,
-              "style": "solid",
-              "color": "#D4D4D8"
-            }
-          }
+          "widthMode": "fill"
         },
         "cells": [
           {

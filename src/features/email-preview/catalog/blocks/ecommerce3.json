@@ -95,14 +95,7 @@
               "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -130,14 +123,7 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 190,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 190
                     },
                     "children": [
                       {
@@ -199,14 +185,7 @@
                       "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 160,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 160
                     },
                     "children": [
                       {
@@ -265,14 +244,7 @@
                       "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 68,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 68
                     },
                     "children": [
                       {
@@ -329,14 +301,7 @@
               "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -364,14 +329,7 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 190,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 190
                     },
                     "children": [
                       {
@@ -433,14 +391,7 @@
                       "backgroundColor": "#E4E4E7",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 160,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 160
                     },
                     "children": [
                       {
@@ -499,14 +450,7 @@
                       "backgroundColor": "#E4E4E7",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 68,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 68
                     },
                     "children": [
                       {
@@ -563,14 +507,7 @@
               "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -598,14 +535,7 @@
                       "backgroundColor": "#FFFFFF",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 190,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 190
                     },
                     "children": [
                       {
@@ -667,14 +597,7 @@
                       "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 160,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 160
                     },
                     "children": [
                       {
@@ -733,14 +656,7 @@
                       "backgroundColor": "#F4F4F5",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "height": 68,
-                      "border": {
-                        "top": {
-                          "width": 1,
-                          "style": "solid",
-                          "color": "#D4D4D8"
-                        }
-                      }
+                      "height": 68
                     },
                     "children": [
                       {

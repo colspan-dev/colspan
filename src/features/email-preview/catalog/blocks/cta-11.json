@@ -16,7 +16,7 @@
           54
         ]
       },
-      "backgroundColor": "#F4F4F5"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -47,33 +47,13 @@
                   "padding": [
                     0,
                     0,
-                    0,
+                    20,
                     0
                   ],
                   "margin": [
                     0,
                     0,
                     0,
-                    0
-                  ]
-                }
-              },
-              {
-                "id": "nwGZlm0N",
-                "type": "divider",
-                "color": "#D4D4D8",
-                "height": 1,
-                "spacing": {
-                  "padding": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ],
-                  "margin": [
-                    18,
-                    0,
-                    18,
                     0
                   ]
                 }

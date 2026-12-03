@@ -95,14 +95,7 @@
               "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -177,8 +170,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -198,7 +190,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -210,7 +203,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -229,8 +222,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -250,7 +242,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -273,14 +266,7 @@
               "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -355,8 +341,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -376,7 +361,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -388,7 +374,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -407,8 +393,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -428,7 +413,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -451,14 +437,7 @@
               "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "width": 33,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 33
             },
             "children": [
               {
@@ -533,8 +512,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -554,7 +532,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -566,7 +545,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -585,8 +564,7 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
@@ -606,7 +584,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }

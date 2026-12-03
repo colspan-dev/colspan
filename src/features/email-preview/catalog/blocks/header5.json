@@ -45,14 +45,7 @@
               "hiddenOnMobile": false,
               "verticalAlign": "middle",
               "horizontalAlign": "left",
-              "width": 100,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#3F3F46"
-                }
-              }
+              "width": 100
             },
             "children": [
               {
@@ -63,7 +56,7 @@
                   "padding": [
                     30,
                     34,
-                    0,
+                    12,
                     34
                   ],
                   "margin": [
@@ -71,26 +64,6 @@
                     0,
                     0,
                     0
-                  ]
-                }
-              },
-              {
-                "id": "L5n0teA1",
-                "type": "divider",
-                "color": "#52525B",
-                "height": 2,
-                "spacing": {
-                  "padding": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ],
-                  "margin": [
-                    20,
-                    34,
-                    0,
-                    34
                   ]
                 }
               },

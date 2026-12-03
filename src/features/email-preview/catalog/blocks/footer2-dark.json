@@ -183,7 +183,7 @@
         "settings": {
           "spacing": {},
           "backgroundColor": "transparent",
-          "gap": 0,
+          "gap": 24,
           "collapseOnMobile": true,
           "widthMode": "fill"
         },
@@ -203,7 +203,7 @@
                 "type": "image",
                 "src": "img/system/logos/logo-white.png",
                 "link": "https://example.com",
-                "alt": "MySigMail",
+                "alt": "Colspan",
                 "width": 150,
                 "spacing": {
                   "margin": [
@@ -225,14 +225,7 @@
           {
             "id": "pl_hzwwV",
             "settings": {
-              "spacing": {
-                "padding": [
-                  0,
-                  0,
-                  0,
-                  30
-                ]
-              },
+              "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "top",
               "horizontalAlign": "left",
@@ -256,7 +249,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               },
               {
                 "type": "row",
@@ -264,7 +258,7 @@
                 "settings": {
                   "spacing": {
                     "margin": [
-                      0,
+                      16,
                       0,
                       0,
                       0
@@ -295,7 +289,7 @@
                       {
                         "id": "NdMFWmnp",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Update preferences</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Update preferences</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -309,7 +303,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   },
@@ -326,7 +321,7 @@
                       {
                         "id": "OwkBqAnx",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Unsubscribe</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Unsubscribe</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -340,7 +335,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   },
@@ -357,7 +353,7 @@
                       {
                         "id": "P3pvIU5L",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Policies</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Policies</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -371,7 +367,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }

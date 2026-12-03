@@ -16,7 +16,7 @@
           30
         ]
       },
-      "backgroundColor": "#F4F4F5",
+      "backgroundColor": "#FFFFFF",
       "backgroundImage": {
         "url": "img/catalog/monochrome/backgrounds/ribbed-glass-light.png",
         "repeat": "no-repeat",
@@ -43,14 +43,7 @@
               "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "width": 24,
-              "border": {
-                "top": {
-                  "width": 1,
-                  "style": "solid",
-                  "color": "#D4D4D8"
-                }
-              }
+              "width": 24
             },
             "children": [
               {
