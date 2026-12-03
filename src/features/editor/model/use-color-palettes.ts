@@ -3,10 +3,12 @@ import type { CanvasBlockInstance, GeneralTool } from '@/entities/template'
 import { computed, ref } from 'vue'
 import { BORDER_SIDES, normalizeEmailColor } from '@/entities/style'
 import { splitCssDeclarations, splitCssProperty } from '@/shared/lib/css-style'
+import { getEmbedConfig } from './embed-config'
 import { general, installed } from './state'
 
 const RECENT_COLORS_KEY = 'card.color-picker.recent.v1'
 const RECENT_COLORS_LIMIT = 12
+const persistRecentColors = typeof window !== 'undefined' && !getEmbedConfig().enabled
 const recentColors = ref<string[]>(readRecentColors())
 
 export function normalizeRecentColors(values: unknown, next?: string) {
@@ -21,7 +23,7 @@ export function normalizeRecentColors(values: unknown, next?: string) {
 }
 
 function readRecentColors() {
-  if (typeof window === 'undefined')
+  if (!persistRecentColors)
     return []
   try {
     const value: unknown = JSON.parse(window.localStorage.getItem(RECENT_COLORS_KEY) || '[]')
@@ -102,7 +104,7 @@ export function rememberColor(value: string) {
   if (next.length === 0)
     return
   recentColors.value = next
-  if (typeof window !== 'undefined') {
+  if (persistRecentColors) {
     try {
       window.localStorage.setItem(RECENT_COLORS_KEY, JSON.stringify(recentColors.value))
     }
@@ -114,7 +116,7 @@ export function rememberColor(value: string) {
 
 export function clearRecentColors() {
   recentColors.value = []
-  if (typeof window !== 'undefined') {
+  if (persistRecentColors) {
     try {
       window.localStorage.removeItem(RECENT_COLORS_KEY)
     }

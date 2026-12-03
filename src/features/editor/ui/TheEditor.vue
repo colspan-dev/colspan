@@ -2,11 +2,18 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useInlineTextEditing } from '@/features/editor/components/tools/text/composables/use-inline-text-editing'
 import InlineTextToolbar from '@/features/editor/components/tools/text/InlineTextToolbar.vue'
-import { useCanvas, usePersistence, useSelection } from '@/features/editor/model'
+import {
+  useCanvas,
+  useEditorShortcuts,
+  useEmbedBridge,
+  usePersistence,
+  useSelection,
+} from '@/features/editor/model'
 import Editor from '@/features/editor/ui/EditorCanvas.vue'
 import { renderToShadowDom } from '@/shared/lib/shadow-dom'
 
 const previewRef = ref()
+const inspectorKey = ref(0)
 
 const { general } = useCanvas()
 const { resetSelection } = useSelection()
@@ -58,6 +65,11 @@ onMounted(() => {
   document.addEventListener('pointerdown', finishInlineEditingOnOutsidePointer)
 })
 
+useEditorShortcuts()
+useEmbedBridge(stopEditing, () => {
+  inspectorKey.value += 1
+})
+
 onBeforeUnmount(() => {
   document.removeEventListener('pointerdown', finishInlineEditingOnOutsidePointer)
 })
@@ -72,7 +84,7 @@ onBeforeUnmount(() => {
       ref="previewRef"
       :style="previewHostStyle"
     />
-    <EditorTools />
+    <EditorTools :key="inspectorKey" />
     <InlineTextToolbar
       v-if="activeEditor && activeEditorProfile && editingAtomId"
       :atom-id="editingAtomId"

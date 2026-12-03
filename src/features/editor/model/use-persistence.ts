@@ -1,6 +1,7 @@
 import type { TemplateValidationIssue } from '@/entities/template'
 import { watch } from 'vue'
 import { parseTemplateExportJson, TEMPLATE_LOCAL_STORAGE_KEY } from '@/entities/template'
+import { getEmbedConfig } from './embed-config'
 import { general, installed, templateImportIssues } from './state'
 import { useHistory } from './use-history'
 import { useTemplateIO } from './use-template-io'
@@ -8,12 +9,15 @@ import { useTemplateIO } from './use-template-io'
 let _instance: ReturnType<typeof _createPersistence> | null = null
 
 function _createPersistence() {
+  const { enabled: isEmbed } = getEmbedConfig()
   let templatePersistenceInitialized = false
 
   function persistTemplateToLocalStorage() {
-    const templateIO = useTemplateIO()
+    if (isEmbed || typeof window === 'undefined')
+      return
 
-    if (typeof window === 'undefined' || templateIO.isPersistIgnored())
+    const templateIO = useTemplateIO()
+    if (templateIO.isPersistIgnored())
       return
 
     try {
@@ -35,7 +39,7 @@ function _createPersistence() {
       }
     }
 
-    const raw = window.localStorage.getItem(TEMPLATE_LOCAL_STORAGE_KEY)
+    const raw = isEmbed ? null : window.localStorage.getItem(TEMPLATE_LOCAL_STORAGE_KEY)
 
     if (!raw) {
       history.resetHistory()
@@ -69,7 +73,7 @@ function _createPersistence() {
   }
 
   function initTemplatePersistence() {
-    if (templatePersistenceInitialized || typeof window === 'undefined')
+    if (templatePersistenceInitialized || isEmbed || typeof window === 'undefined')
       return
 
     templatePersistenceInitialized = true

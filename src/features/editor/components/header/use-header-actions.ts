@@ -1,5 +1,4 @@
 import type { TemplateImportMode } from '@/entities/template'
-import { useEventListener } from '@vueuse/core'
 import { computed, ref, watch } from 'vue'
 import {
   useCanvas,
@@ -8,16 +7,6 @@ import {
   useHistory,
   useTemplateIO,
 } from '@/features/editor/model'
-
-function isTextInputElement(target: EventTarget | null) {
-  if (!(target instanceof HTMLElement))
-    return false
-
-  if (target.isContentEditable)
-    return true
-
-  return ['input', 'textarea', 'select'].includes(target.tagName.toLowerCase())
-}
 
 export function useHeaderActions() {
   const { exportTemplateHtml, exportTemplateJson, importTemplateFromJson } = useTemplateIO()
@@ -190,34 +179,6 @@ export function useHeaderActions() {
   function onRedo() {
     redo()
   }
-
-  function onKeyDown(event: KeyboardEvent) {
-    if (!(event.metaKey || event.ctrlKey) || event.altKey)
-      return
-
-    if (isTextInputElement(event.target))
-      return
-
-    if (event.key.toLowerCase() !== 'z')
-      return
-
-    if (event.shiftKey) {
-      if (!canRedo.value)
-        return
-
-      event.preventDefault()
-      redo()
-      return
-    }
-
-    if (!canUndo.value)
-      return
-
-    event.preventDefault()
-    undo()
-  }
-
-  useEventListener('keydown', onKeyDown, { passive: false })
 
   watch(importDialogVisible, (open) => {
     if (!open)
