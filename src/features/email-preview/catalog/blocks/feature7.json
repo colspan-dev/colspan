@@ -20,136 +20,162 @@
     },
     "rows": [
       {
-        "id": "DHHtUKZl",
+        "id": "5CEAsHk7",
+        "type": "row",
         "settings": {
-          "spacing": {
-            "padding": [
-              32,
-              32,
-              32,
-              32
-            ]
-          },
-          "backgroundColor": "#18181B",
+          "spacing": {},
+          "backgroundColor": "transparent",
           "hiddenOnMobile": false,
           "collapseOnMobile": true,
-          "gap": 16,
+          "gap": 0,
           "widthMode": "fill"
         },
         "cells": [
           {
-            "id": "AZQ4iZ_G",
+            "id": "VFcX26xN",
             "settings": {
               "spacing": {
                 "padding": [
-                  0,
-                  0,
-                  24,
-                  0
+                  32,
+                  32,
+                  32,
+                  32
                 ]
               },
-              "backgroundColor": "transparent",
-              "verticalAlign": "middle",
-              "horizontalAlign": "left",
-              "width": 62
+              "backgroundColor": "#18181B",
+              "verticalAlign": "top",
+              "horizontalAlign": "left"
             },
             "children": [
               {
-                "id": "PfVfez8T",
-                "type": "text",
-                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FEATURE SPOTLIGHT</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:34px\">The tree stays visible while the message changes.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:14px\">A focused capability with enough context to explain why it matters.</span></p></div>",
-                "spacing": {
-                  "padding": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ],
-                  "margin": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ]
-                }
-              },
-              {
-                "id": "wDtgpfcV",
-                "type": "button",
-                "value": "<span style=\"color:#18181B;font-size:15px\">See the editor</span>",
-                "link": "https://colspan.dev/start",
-                "backgroundColor": "#FAFAFA",
-                "borderRadius": {
-                  "topLeft": 0,
-                  "topRight": 0,
-                  "bottomRight": 0,
-                  "bottomLeft": 0
+                "id": "DHHtUKZl",
+                "settings": {
+                  "spacing": {},
+                  "backgroundColor": "transparent",
+                  "hiddenOnMobile": false,
+                  "collapseOnMobile": true,
+                  "gap": 16,
+                  "widthMode": "fill"
                 },
-                "padding": [
-                  13,
-                  20,
-                  13,
-                  20
+                "cells": [
+                  {
+                    "id": "AZQ4iZ_G",
+                    "settings": {
+                      "spacing": {
+                        "padding": [
+                          0,
+                          0,
+                          24,
+                          0
+                        ]
+                      },
+                      "backgroundColor": "transparent",
+                      "verticalAlign": "middle",
+                      "horizontalAlign": "left",
+                      "width": 62
+                    },
+                    "children": [
+                      {
+                        "id": "PfVfez8T",
+                        "type": "text",
+                        "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FEATURE SPOTLIGHT</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:34px\">The tree stays visible while the message changes.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:14px\">A focused capability with enough context to explain why it matters.</span></p></div>",
+                        "spacing": {
+                          "padding": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ],
+                          "margin": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "id": "wDtgpfcV",
+                        "type": "button",
+                        "value": "<span style=\"color:#18181B;font-size:15px\">See the editor</span>",
+                        "link": "https://colspan.dev/start",
+                        "backgroundColor": "#FAFAFA",
+                        "borderRadius": {
+                          "topLeft": 0,
+                          "topRight": 0,
+                          "bottomRight": 0,
+                          "bottomLeft": 0
+                        },
+                        "padding": [
+                          13,
+                          20,
+                          13,
+                          20
+                        ],
+                        "spacing": {
+                          "padding": [
+                            13,
+                            20,
+                            13,
+                            20
+                          ],
+                          "margin": [
+                            18,
+                            0,
+                            0,
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mdFDfTtt",
+                    "settings": {
+                      "spacing": {
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "backgroundColor": "#E4E4E7",
+                      "verticalAlign": "middle",
+                      "horizontalAlign": "center",
+                      "width": 38
+                    },
+                    "children": [
+                      {
+                        "id": "mu7prwhQ",
+                        "type": "image",
+                        "src": "img/catalog/monochrome/devices/mechanical-keyboard.png",
+                        "link": "https://colspan.dev/features",
+                        "alt": "Mechanical keyboard",
+                        "spacing": {
+                          "padding": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ],
+                          "margin": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "width": 197
+                      }
+                    ]
+                  }
                 ],
-                "spacing": {
-                  "padding": [
-                    13,
-                    20,
-                    13,
-                    20
-                  ],
-                  "margin": [
-                    18,
-                    0,
-                    0,
-                    0
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "id": "mdFDfTtt",
-            "settings": {
-              "spacing": {
-                "padding": [
-                  0,
-                  0,
-                  0,
-                  0
-                ]
-              },
-              "backgroundColor": "#E4E4E7",
-              "verticalAlign": "middle",
-              "horizontalAlign": "center",
-              "width": 38
-            },
-            "children": [
-              {
-                "id": "mu7prwhQ",
-                "type": "image",
-                "src": "img/catalog/monochrome/devices/mechanical-keyboard.png",
-                "link": "https://colspan.dev/features",
-                "alt": "Mechanical keyboard",
-                "spacing": {
-                  "padding": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ],
-                  "margin": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ]
-                }
+                "type": "row"
               }
             ]
           }
-        ],
-        "type": "row"
+        ]
       },
       {
         "id": "1XusRo4M",

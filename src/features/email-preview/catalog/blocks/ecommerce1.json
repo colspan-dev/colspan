@@ -247,7 +247,7 @@
                         "src": "img/catalog/monochrome/devices/webcam.png",
                         "link": "https://colspan.dev/features",
                         "alt": "Compact webcam",
-                        "width": 112,
+                        "width": 91,
                         "spacing": {
                           "padding": [
                             0,
@@ -307,7 +307,7 @@
                         "src": "img/catalog/monochrome/fashion-travel/city-backpack.png",
                         "link": "https://colspan.dev/features",
                         "alt": "City backpack",
-                        "width": 112,
+                        "width": 91,
                         "spacing": {
                           "padding": [
                             0,

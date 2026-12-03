@@ -132,7 +132,7 @@
                         "src": "img/catalog/monochrome/fashion-travel/bomber-jacket.png",
                         "link": "https://colspan.dev/features",
                         "alt": "Bomber jacket",
-                        "width": 165,
+                        "width": 129,
                         "spacing": {
                           "padding": [
                             0,
@@ -338,7 +338,7 @@
                         "src": "img/catalog/monochrome/devices/handheld-console.png",
                         "link": "https://colspan.dev/features",
                         "alt": "Handheld game console",
-                        "width": 165,
+                        "width": 129,
                         "spacing": {
                           "padding": [
                             0,

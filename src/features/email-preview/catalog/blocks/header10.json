@@ -124,7 +124,7 @@
                 "src": "img/catalog/monochrome/fashion-travel/bomber-jacket.png",
                 "link": "https://colspan.dev/start",
                 "alt": "Bomber jacket",
-                "width": 185,
+                "width": 112,
                 "spacing": {
                   "padding": [
                     0,
@@ -165,7 +165,7 @@
                 "src": "img/catalog/monochrome/products/skincare-bottle.png",
                 "link": "https://colspan.dev/start",
                 "alt": "Skincare bottle",
-                "width": 165,
+                "width": 112,
                 "spacing": {
                   "padding": [
                     0,
