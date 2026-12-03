@@ -19,11 +19,12 @@ import {
       Keep email design open
     </div>
     <p class="mb-3 leading-4">
-      Card is the production-grade, open-source alternative to commercial email builders.
+      Colspan is an open-source HTML email builder.
     </p>
 
     <Button
       as="a"
+      variant="outline"
       size="sm"
       class="mb-1 w-full"
       href="https://github.com/colspan-dev/colspan"
@@ -31,7 +32,7 @@ import {
       rel="noopener noreferrer"
     >
       <Star class="fill-current" />
-      Star Card on GitHub
+      Star on GitHub
     </Button>
 
     <DropdownMenu>
@@ -49,7 +50,7 @@ import {
         align="center"
         class="w-56"
       >
-        <DropdownMenuLabel>Support Card development</DropdownMenuLabel>
+        <DropdownMenuLabel>Support Colspan development</DropdownMenuLabel>
         <DropdownMenuItem as-child>
           <a
             href="https://opencollective.com/mysigmail"
