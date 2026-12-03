@@ -183,7 +183,9 @@ describe('strict v1 borders', () => {
       const document = new DOMParser().parseFromString(html, 'text/html')
       const visualWrapper = document.body.firstElementChild as HTMLElement
       const container = visualWrapper.querySelector('table') as HTMLTableElement
-      const innerBlock = container.tBodies[0]!.rows[0]!.cells[0]!.firstElementChild as HTMLElement
+      const blockCell = container.tBodies[0]!.rows[0]!.cells[0]!
+      const innerBlock
+        = kind === 'preview' ? (blockCell.firstElementChild as HTMLElement) : blockCell
       const rowOwner
         = kind === 'preview'
           ? document.querySelector<HTMLTableElement>(`[data-node-id="row:${block.rows[0]!.id}"]`)!
@@ -245,7 +247,7 @@ describe('strict v1 borders', () => {
     }
   })
 
-  it('puts atom borders on the Text box cell, Button link and Image element', () => {
+  it('puts atom borders on the Text box, Button and Image visual elements', () => {
     const block = createBlockNode('Atom borders')
     const cell = block.rows[0]!.cells[0]!
     const text = createTextAtom('<p>Atom border text</p>')
@@ -288,9 +290,10 @@ describe('strict v1 borders', () => {
       expect(textWrapper.style.borderTopWidth).toBe('')
       expect(textTable.style.width).toBe('auto')
       expect(textParagraph.style.margin).toBe('0px')
-      expect(buttonOwner.style.borderRightWidth).toBe('3px')
-      expect(buttonOwner.style.borderRightStyle).toBe('dashed')
-      expect(buttonOwner.style.borderRightColor).toBe('rgb(68, 85, 102)')
+      const buttonBorderOwner = kind === 'preview' ? buttonOwner : buttonOwner.closest('td')!
+      expect(buttonBorderOwner.style.borderRightWidth).toBe('3px')
+      expect(buttonBorderOwner.style.borderRightStyle).toBe('dashed')
+      expect(buttonBorderOwner.style.borderRightColor).toBe('rgb(68, 85, 102)')
       expect(imageOwner.style.borderBottomWidth).toBe('4px')
       expect(imageOwner.style.borderBottomStyle).toBe('dotted')
       expect(imageOwner.style.borderBottomColor).toBe('rgb(119, 136, 153)')
@@ -299,9 +302,9 @@ describe('strict v1 borders', () => {
       expect(imageOwner.hasAttribute('data-selection-owner')).toBe(kind === 'preview')
       expect(document.querySelector('[data-selection-content]') !== null).toBe(kind === 'preview')
 
-      expect(buttonOwner.parentElement?.style.cssText ?? '').not.toMatch(
-        /border-(?:top|right|bottom|left):/,
-      )
+      expect(
+        (kind === 'preview' ? buttonOwner.parentElement : buttonOwner)?.style.cssText ?? '',
+      ).not.toMatch(/border-(?:top|right|bottom|left):/)
       expect(imageOwner.parentElement?.style.cssText ?? '').not.toMatch(
         /border-(?:top|right|bottom|left):/,
       )

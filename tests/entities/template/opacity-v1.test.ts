@@ -186,9 +186,10 @@ describe('strict v1 opacity', () => {
           )!
           : rowOwner.tBodies[0]!.rows[0]!.cells[0]!
       const textOwner = document.querySelector<HTMLElement>('[data-slot="email-text-box"]')!
-      const buttonOwner = document.querySelector<HTMLAnchorElement>(
+      const buttonLink = document.querySelector<HTMLAnchorElement>(
         'a[href="https://opacity-button.test"]',
       )!
+      const buttonOwner = kind === 'preview' ? buttonLink : buttonLink.closest('td')!
       const dividerOwner = document.querySelector('hr')!
       const imageOwner = document.querySelector<HTMLImageElement>('img[alt="Opacity image"]')!
 
@@ -205,7 +206,7 @@ describe('strict v1 opacity', () => {
 
       expect(textOwner.querySelector('table')!.style.opacity).toBe('')
       expect(textOwner.querySelector('td')!.style.opacity).toBe('')
-      expect(buttonOwner.parentElement!.style.opacity).toBe('')
+      expect((kind === 'preview' ? buttonLink.parentElement : buttonLink)!.style.opacity).toBe('')
       expect(dividerOwner.parentElement!.style.opacity).toBe('')
       expect(imageOwner.parentElement!.style.opacity).toBe('')
       expect(imageOwner.parentElement!.parentElement!.style.opacity).toBe('')

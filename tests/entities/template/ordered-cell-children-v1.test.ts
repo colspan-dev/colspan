@@ -34,8 +34,10 @@ import {
   menu,
   transactional,
 } from '@/features/email-preview/catalog/load-blocks'
+import { addEmailColorFallbacksToHtml } from '@/features/email-preview/lib/email-color-fallback'
 import BlockRendererRowNode from '@/features/email-preview/ui/BlockRendererRowNode.vue'
 import EmailExportDocument from '@/features/email-preview/ui/EmailExportDocument.vue'
+import ExportBlockRenderer from '@/features/email-preview/ui/ExportBlockRenderer.vue'
 import ExportBlockRendererRowNode from '@/features/email-preview/ui/ExportBlockRendererRowNode.vue'
 
 const general = {
@@ -454,6 +456,109 @@ describe('ordered cell children v1', () => {
       expect(html).toContain('align="right"')
       expect(html).toContain('margin-left: auto; margin-right: 0px')
     }
+  })
+
+  it('lets exported blocks fill the responsive email container', () => {
+    const block = createBlockNode('Full-width block')
+    const ExportRoot = defineComponent({
+      setup: () => () =>
+        h(EmailExportDocument, {
+          components: [{ id: 'component', version: 1, block }],
+          general,
+        }),
+    })
+
+    const html = renderEmailHtml(ExportRoot)
+    const document = new DOMParser().parseFromString(html, 'text/html')
+    const container = document.body.querySelector('table')
+    const blockTable = container?.querySelector('table')
+
+    expect(container?.getAttribute('width')).toBe('600')
+    expect(container?.style.width).toBe('600px')
+    expect(container?.style.maxWidth).toBe('100%')
+    expect(blockTable?.getAttribute('width')).toBe('100%')
+    expect(blockTable?.style.maxWidth).toBe('100%')
+  })
+
+  it.each([
+    ['#123456', '#123456', 'rgb(18, 52, 86)'],
+    ['rgba(18, 52, 86, 0.5)', '#123456', 'rgba(18, 52, 86, 0.5)'],
+    ['transparent', null, 'transparent'],
+    ['#12345600', null, 'transparent'],
+    ['rgba(18, 52, 86, 0)', null, 'transparent'],
+    ['invalid', null, ''],
+  ])(
+    'exports block padding and background on the table cell for %s',
+    (backgroundColor, bgcolor, cssColor) => {
+      const block = createBlockNode('Background')
+      const url = 'https://example.com/background.png'
+      block.settings.backgroundColor = backgroundColor
+      block.settings.backgroundImage = {
+        url,
+        repeat: 'no-repeat',
+        size: 'cover',
+        position: 'center',
+      }
+      block.settings.spacing.padding = [4, 8, 12, 16]
+      const ExportRoot = defineComponent({ setup: () => () => h(ExportBlockRenderer, { block }) })
+
+      const html = addEmailColorFallbacksToHtml(renderEmailHtml(ExportRoot))
+      const document = new DOMParser().parseFromString(html, 'text/html')
+      const table = document.body.querySelector('table')
+      const cell = table?.querySelector<HTMLTableCellElement>(':scope > tbody > tr > td')
+
+      expect(table?.getAttribute('role')).toBe('presentation')
+      expect(cell?.getAttribute('bgcolor')).toBe(bgcolor)
+      expect(cell?.style.backgroundColor).toBe(cssColor)
+      if (cssColor === 'transparent') {
+        expect(cell?.getAttribute('style')?.match(/\bbackground-color:[^;]+/g)).toEqual([
+          'background-color: transparent',
+        ])
+      }
+      expect(cell?.style.backgroundImage).toContain(url)
+      expect(cell?.style.padding).toBe('4px 8px 12px 16px')
+    },
+  )
+
+  it('exports explicit image dimensions as HTML attributes and responsive CSS', () => {
+    const sized = { ...createImageAtom(), alt: 'Sized', width: 160, height: 90 }
+    const automatic = { ...createImageAtom(), alt: 'Automatic', width: undefined }
+    const row = createRowNode([createCellNode([sized, automatic])])
+    const ExportRoot = defineComponent({
+      setup: () => () => h(ExportBlockRendererRowNode, { row }),
+    })
+
+    const html = renderEmailHtml(ExportRoot)
+    const document = new DOMParser().parseFromString(html, 'text/html')
+    const sizedImage = document.querySelector<HTMLImageElement>('img[alt="Sized"]')
+    const automaticImage = document.querySelector<HTMLImageElement>('img[alt="Automatic"]')
+
+    expect(sizedImage?.getAttribute('width')).toBe('160')
+    expect(sizedImage?.getAttribute('height')).toBe('90')
+    expect(sizedImage?.style.width).toBe('160px')
+    expect(sizedImage?.style.height).toBe('90px')
+    expect(sizedImage?.style.maxWidth).toBe('100%')
+    expect(automaticImage?.getAttribute('width')).toBeNull()
+    expect(automaticImage?.getAttribute('height')).toBeNull()
+    expect(automaticImage?.style.width).toBe('')
+    expect(automaticImage?.style.height).toBe('')
+  })
+
+  it('exports empty spacer cells with an explicit Outlook width and mobile gap style', () => {
+    const row = createRowNode([createCellNode(), createCellNode()])
+    row.settings.gap = 16
+    const ExportRoot = defineComponent({
+      setup: () => () => h(ExportBlockRendererRowNode, { row }),
+    })
+    const document = new DOMParser().parseFromString(renderEmailHtml(ExportRoot), 'text/html')
+    const spacer = document.querySelector<HTMLTableCellElement>('td.e-col-gap')
+
+    expect(spacer?.getAttribute('width')).toBe('16')
+    expect(spacer?.style.width).toBe('16px')
+    expect(spacer?.getAttribute('aria-hidden')).toBe('true')
+    expect(spacer?.classList.contains('e-col-gap-mobile-collapse')).toBe(true)
+    expect(spacer?.textContent?.trim()).toBe('')
+    expect(spacer?.textContent).not.toContain('\u00A0')
   })
 
   it('exports align variants with email-safe table wrappers', () => {

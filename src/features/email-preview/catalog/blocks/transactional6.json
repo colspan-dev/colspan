@@ -42,7 +42,7 @@
               {
                 "id": "FaXd6YW5",
                 "type": "text",
-                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SECURITY REQUEST</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#FAFAFA;font-size:32px\">Reset your password.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#D4D4D8;font-size:14px\">We received a request to update the password for maya@example.com. This link expires in 30 minutes.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SECURITY REQUEST</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#FAFAFA;font-size:32px\">Reset your password.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#D4D4D8;font-size:14px\">We received a request to update the password for <a href=\"mailto:maya@example.com\" style=\"color:#AFC7FF\">maya@example.com</a>. This link expires in 30 minutes.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

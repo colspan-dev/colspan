@@ -59,7 +59,7 @@
                 "src": "img/catalog/monochrome/devices/vr-headset-kit.png",
                 "link": "https://colspan.dev/features",
                 "alt": "Virtual reality headset kit",
-                "width": 245,
+                "width": 214,
                 "spacing": {
                   "padding": [
                     0,
@@ -80,7 +80,14 @@
           {
             "id": "xlF46-Jv",
             "settings": {
-              "spacing": {},
+              "spacing": {
+                "padding": [
+                  20,
+                  18,
+                  20,
+                  18
+                ]
+              },
               "backgroundColor": "#18181B",
               "verticalAlign": "middle",
               "horizontalAlign": "left",
@@ -100,10 +107,10 @@
                 "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">01 / SYSTEM</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:24px\">Structure before styling.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:13px\">Rows, cells and atoms stay explicit while the visual layer changes.</span></p></div>",
                 "spacing": {
                   "padding": [
-                    20,
-                    18,
-                    20,
-                    18
+                    0,
+                    0,
+                    0,
+                    0
                   ],
                   "margin": [
                     0,

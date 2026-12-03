@@ -11,7 +11,7 @@ import {
 } from '@/entities/template'
 import { useInlineTextEditing } from '@/features/editor/components/tools/text/composables/use-inline-text-editing'
 import { createInlineButtonExtensions } from '@/features/editor/components/tools/text/text-editor-core'
-import { useCanvas, useHistory } from '@/features/editor/model'
+import { useCanvas, useHistory, useTemplateIO } from '@/features/editor/model'
 import BlockRendererRowNode from '@/features/email-preview/ui/BlockRendererRowNode.vue'
 import ExportBlockRenderer from '@/features/email-preview/ui/ExportBlockRenderer.vue'
 
@@ -135,6 +135,60 @@ describe('button inline editing contract', () => {
     expect(html).toContain('href="https://outer.example"')
     expect(html).not.toContain('nested.example')
   })
+
+  it('exports button padding and outer spacing in separate table cells around one link', () => {
+    const button = createButtonAtom()
+    button.link = 'https://button.example'
+    button.padding = [4, 8, 4, 8]
+    button.spacing = { padding: [12, 24, 10, 20], margin: [22, 34, 30, 34] }
+    button.backgroundColor = '#191e23'
+    button.hiddenOnMobile = true
+    const { block, payload } = templateWithButton(button)
+    block.rows[0]!.cells[0]!.settings.horizontalAlign = 'right'
+    const { installed } = useCanvas()
+    const previous = installed.value
+
+    try {
+      installed.value = payload.canvas.components
+      const html = useTemplateIO().exportTemplateHtml()
+      const document = new DOMParser().parseFromString(html, 'text/html')
+      const links = document.querySelectorAll<HTMLAnchorElement>('a[href="https://button.example"]')
+      const link = links[0]!
+      const buttonCell = link.closest('td')!
+      const spacingCell = buttonCell.closest('table')!.parentElement!.closest('td')!
+
+      expect(links).toHaveLength(1)
+      expect(spacingCell.getAttribute('align')).toBe('right')
+      expect(spacingCell.style.paddingBottom).toBe('30px')
+      expect(spacingCell.style.paddingLeft).toBe('34px')
+      expect(spacingCell.closest('table')!.classList.contains('e-mobile-hidden')).toBe(true)
+      expect(buttonCell.getAttribute('bgcolor')).toBe('#191E23')
+      expect(buttonCell.style.padding).toBe('12px 24px 10px 20px')
+      expect(link.style.padding).toBe('')
+      expect(link.style.display).toBe('block')
+      expect(link.firstElementChild?.getAttribute('style')).toContain('line-height: 120%')
+    }
+    finally {
+      installed.value = previous
+    }
+  })
+
+  it.each(['#12345600', 'rgba(18, 52, 86, 0.6)', 'invalid'])(
+    'omits opaque button bgcolor for %s',
+    (backgroundColor) => {
+      const button = createButtonAtom()
+      button.link = 'https://button.example'
+      button.backgroundColor = backgroundColor
+      const { block } = templateWithButton(button)
+      const Root = defineComponent({ setup: () => () => h(ExportBlockRenderer, { block }) })
+      const document = new DOMParser().parseFromString(render(Root), 'text/html')
+      const buttonCell = document.querySelector('a[href="https://button.example"]')!.closest('td')!
+
+      expect(buttonCell.style.paddingBottom).toBe('12px')
+      expect(buttonCell.style.paddingRight).toBe('24px')
+      expect(buttonCell.hasAttribute('bgcolor')).toBe(false)
+    },
+  )
 
   it('groups typed gateway updates into app history and supports undo/redo', () => {
     vi.useFakeTimers()
