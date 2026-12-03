@@ -241,7 +241,7 @@ function stringValue(value: unknown) {
     data-slot="inline-text-toolbar"
     :data-inline-text-toolbar="atomId"
     :style="toolbarPosition"
-    class="p-inline-text-toolbar fixed z-50 flex w-max max-w-[min(541px,calc(100vw-24px))] flex-wrap items-center gap-1 rounded-lg border border-border bg-popover p-1.5 text-popover-foreground shadow-xl"
+    class="p-inline-text-toolbar fixed z-50 flex w-max max-w-[min(600px,calc(100vw-24px))] flex-wrap items-center gap-1 rounded-lg border border-border bg-popover p-1.5 text-popover-foreground shadow-xl"
     role="toolbar"
     aria-label="Text formatting"
     @mousedown.stop
