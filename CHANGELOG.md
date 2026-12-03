@@ -1,3 +1,14 @@
+## 0.19.0 (2026-12-03)
+
+### Features
+
+- **editor:** refresh Colspan branding and preset catalog (#78) ([d2cb1be](https://github.com/colspan-dev/colspan/commit/d2cb1be61fb42c0ff9eb46e379b8386737072161))
+
+### Other
+
+- remove brand assets folder from the repository (#77) ([4711005](https://github.com/colspan-dev/colspan/commit/4711005cd273c33245a04bab0549e676f2606563))
+- remove agent instruction files from the repository (#76) ([9ed54b1](https://github.com/colspan-dev/colspan/commit/9ed54b1cea4e787f1cbc8d18c8d78e4e87d0d70c))
+
 ## 0.18.0 (2026-10-29)
 
 ### Other
