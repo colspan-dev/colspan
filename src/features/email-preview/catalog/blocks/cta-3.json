@@ -98,7 +98,7 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "right",
+              "horizontalAlign": "left",
               "width": 25
             },
             "children": [

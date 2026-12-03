@@ -16,14 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#FFFFFF",
-      "border": {
-        "bottom": {
-          "width": 1,
-          "style": "solid",
-          "color": "#E4E4E7"
-        }
-      }
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -51,7 +44,7 @@
                 "src": "img/system/logos/logo-black.png",
                 "link": "https://example.com",
                 "alt": "Colspan",
-                "width": 150,
+                "width": 110,
                 "spacing": {
                   "margin": [
                     0,
@@ -104,7 +97,7 @@
                       {
                         "id": "nVwOt20D",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Specs</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:16px\">Specs</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -135,7 +128,7 @@
                       {
                         "id": "DoAIJ-eE",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Feature</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:16px\">Feature</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -166,7 +159,7 @@
                       {
                         "id": "-xFIM8i7",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#18181B;font-size:16px\">Price</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:16px\">Price</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

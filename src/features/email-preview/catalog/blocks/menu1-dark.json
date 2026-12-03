@@ -11,9 +11,9 @@
       "spacing": {
         "padding": [
           30,
-          24,
+          20,
           30,
-          24
+          20
         ]
       },
       "backgroundColor": "#18181B"
@@ -35,7 +35,8 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "left"
+              "horizontalAlign": "left",
+              "width": 42
             },
             "children": [
               {
@@ -44,7 +45,7 @@
                 "src": "img/system/logos/logo-white.png",
                 "link": "https://example.com",
                 "alt": "Colspan",
-                "width": 150,
+                "width": 110,
                 "spacing": {
                   "margin": [
                     0,
@@ -68,7 +69,8 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "right"
+              "horizontalAlign": "right",
+              "width": 58
             },
             "children": [
               {
@@ -91,7 +93,7 @@
                   },
                   "backgroundColor": "transparent",
                   "collapseOnMobile": false,
-                  "gap": 10,
+                  "gap": 6,
                   "widthMode": "hug"
                 },
                 "cells": [
@@ -108,7 +110,7 @@
                       {
                         "id": "6UKHhzFm",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Specs</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:15px\">Specs</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -139,7 +141,7 @@
                       {
                         "id": "fItF-scn",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Feature</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:15px\">Feature</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -170,7 +172,7 @@
                       {
                         "id": "qXDSdRDz",
                         "type": "text",
-                        "value": "<p><a href=\"https://example\"><span style=\"color:#FAFAFA;font-size:16px\">Price</span></a></p>",
+                        "value": "<p><a href=\"https://example\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:15px\">Price</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

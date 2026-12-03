@@ -119,7 +119,7 @@
           "backgroundColor": "transparent",
           "hiddenOnMobile": false,
           "collapseOnMobile": false,
-          "gap": 12,
+          "gap": 8,
           "widthMode": "fill"
         },
         "cells": [
@@ -129,9 +129,9 @@
               "spacing": {
                 "padding": [
                   14,
-                  10,
+                  4,
                   14,
-                  10
+                  4
                 ]
               },
               "backgroundColor": "#FFFFFF",
@@ -151,7 +151,7 @@
               {
                 "id": "U4PSDoft",
                 "type": "text",
-                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">01</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:15px\">Confirmed</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">4 Aug · 09:12</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">01</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:13px\">Confirmed</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">4 Aug<br />09:12</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -175,9 +175,9 @@
               "spacing": {
                 "padding": [
                   14,
-                  10,
+                  4,
                   14,
-                  10
+                  4
                 ]
               },
               "backgroundColor": "#E4E4E7",
@@ -197,7 +197,7 @@
               {
                 "id": "-KhaQaFA",
                 "type": "text",
-                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#3F3F46;font-size:14px\"><strong>02</strong></span></p><p style=\"text-align:center\"><span style=\"color:#18181B;font-size:15px\"><strong>In transit</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">5 Aug · 14:40</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#3F3F46;font-size:14px\"><strong>02</strong></span></p><p style=\"text-align:center\"><span style=\"color:#18181B;font-size:13px\"><strong>In transit</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">5 Aug<br />14:40</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -221,9 +221,9 @@
               "spacing": {
                 "padding": [
                   14,
-                  10,
+                  4,
                   14,
-                  10
+                  4
                 ]
               },
               "backgroundColor": "#FFFFFF",
@@ -243,7 +243,7 @@
               {
                 "id": "knn3c3UQ",
                 "type": "text",
-                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">03</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:15px\">Delivered</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">Expected 6 Aug</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">03</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:13px\">Delivered</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">Expected<br />6 Aug</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

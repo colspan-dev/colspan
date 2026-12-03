@@ -67,7 +67,7 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "center",
+              "horizontalAlign": "left",
               "width": 19
             },
             "children": [
@@ -112,7 +112,7 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "center",
+              "horizontalAlign": "left",
               "width": 25
             },
             "children": [

@@ -330,7 +330,7 @@
                       {
                         "id": "HV4c9BWr",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Update preferences</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Update preferences</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -361,7 +361,7 @@
                       {
                         "id": "D6RU2jhw",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Unsubscribe</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Unsubscribe</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -392,7 +392,7 @@
                       {
                         "id": "uRUdGSJM",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#FAFAFA;font-size:14px\">Policies</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#FAFAFA;text-decoration:none\"><span style=\"color:#FAFAFA;font-size:14px\">Policies</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,

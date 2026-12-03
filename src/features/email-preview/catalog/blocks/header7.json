@@ -130,7 +130,7 @@
           "spacing": {},
           "backgroundColor": "transparent",
           "hiddenOnMobile": false,
-          "collapseOnMobile": true,
+          "collapseOnMobile": false,
           "gap": 12,
           "widthMode": "fill"
         },
@@ -141,7 +141,7 @@
               "spacing": {},
               "backgroundColor": "transparent",
               "verticalAlign": "middle",
-              "horizontalAlign": "center",
+              "horizontalAlign": "left",
               "width": 18
             },
             "children": [

@@ -16,14 +16,7 @@
           35
         ]
       },
-      "backgroundColor": "#FFFFFF",
-      "border": {
-        "top": {
-          "width": 1,
-          "style": "solid",
-          "color": "#E4E4E7"
-        }
-      }
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -337,7 +330,7 @@
                       {
                         "id": "VjnGi9f6",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#18181B;font-size:14px\">Update preferences</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:14px\">Update preferences</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -368,7 +361,7 @@
                       {
                         "id": "GIU0GG4-",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#18181B;font-size:14px\">Unsubscribe</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:14px\">Unsubscribe</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
@@ -399,7 +392,7 @@
                       {
                         "id": "EQfYJD-V",
                         "type": "text",
-                        "value": "<p><a href=\"https://example.com\"><span style=\"color:#18181B;font-size:14px\">Policies</span></a></p>",
+                        "value": "<p><a href=\"https://example.com\" style=\"color:#18181B;text-decoration:none\"><span style=\"color:#18181B;font-size:14px\">Policies</span></a></p>",
                         "spacing": {
                           "margin": [
                             0,
