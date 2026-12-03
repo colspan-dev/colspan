@@ -32,9 +32,10 @@ We live in an era of increasing vendor lock-in and centralized control. Entire r
 - Rich-text editing with Google Fonts support
 - Desktop and mobile preview with per-row stacking and mobile visibility controls
 - Responsive HTML export and editable JSON export/import from the UI
+- Static iframe embed mode (`?embed=1`) with a `postMessage` v1 API
 - Import modes: `replace` and `append`
 - Template validation + sanitization on import
-- Auto-persist to `localStorage` and hydration on reload
+- Auto-persist to `localStorage` and hydration on reload in standalone mode
 - Undo and redo
 - Preview rendered in Shadow DOM to isolate editor styles
 
@@ -55,6 +56,26 @@ Environment variables (see `.env.example`):
 | `VITE_APP_TELEMETRY` | `true` enables analytics; leave empty for self-hosting |
 | `VITE_APP_YM_ID` | Yandex Metrica counter id, used only with telemetry |
 
+## Embedding (iframe)
+
+To embed a self-hosted Colspan instance inside another application, load it in an `<iframe>` with `?embed=1` and an explicit `targetOrigin`:
+
+```html
+<iframe src="https://builder.example.com/?embed=1&targetOrigin=https%3A%2F%2Fapp.example.com"></iframe>
+```
+
+In `?embed=1` mode, Colspan hides the top bar and standalone support card, keeps only a compact `Colspan · License & source` attribution footer, disables shared `localStorage` draft persistence, and exposes a `postMessage` v1 API (`namespace: "colspan-embed"`, `version: 1`) with `ready`, `loadTemplate`, `getTemplate`, and `exportHtml`.
+
+See [examples/embed-host](examples/embed-host/README.md) for a complete, zero-build host example that stores two independent drafts on the host side and exports HTML.
+
+When serving Colspan from another origin, configure your web server's `Content-Security-Policy` `frame-ancestors` header to allow your host origin.
+
+## Email client compatibility
+
+All 78 catalog presets have been tested across **Gmail Web**, **Gmail Android**, **Outlook Classic 2024**, **Apple Mail (macOS)**, and **Yahoo Mail**.
+
+Note on Outlook Classic: Outlook's Word rendering engine renders the solid fallback background color for sections where CSS background images are not supported.
+
 ## Development
 
 ```sh
@@ -62,17 +83,13 @@ pnpm i
 pnpm dev
 ```
 
-Run checks with `pnpm lint` and `pnpm test`.
+Run checks with `pnpm lint`, `pnpm test`, and `pnpm build`.
 
-## Roadmap
+## Contributing
 
-The original codebase served well for years, but the web has evolved. I am rewriting the core from scratch with modern web standards and architectural patterns, so the project stays fast, maintainable, and easy to extend for years to come.
+Contributions are welcome — bug reports, email-client compatibility fixes, tests, documentation, and integration examples. See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, checks, and commit conventions, or join [GitHub Discussions](https://github.com/colspan-dev/colspan/discussions).
 
-## Support
-
-Colspan is an open source project and completely free to use.
-
-However, the amount of effort needed to maintain and develop new features for the project is not sustainable without proper financial backing. You can support Colspan development via the following methods:
+If Colspan saves you time, starring the repository ⭐ or supporting development helps keep the project sustainable:
 
 <div align="center">
 
@@ -81,14 +98,6 @@ However, the amount of effort needed to maintain and develop new features for th
 
 </div>
 
-## How can I help?
-
-Since the project is undergoing a major rewrite, architectural decisions are still in flux. Direct code contributions might be tricky at this stage, but I welcome feedback and discussions.
-
-**The best way to help right now is to star the repository ⭐** and share it with others. Visibility helps the project grow!
-
-![](./subscribe.gif)
-
 ## Follow
 
 - News and updates on [Twitter](https://twitter.com/mysigmail).
@@ -96,14 +105,12 @@ Since the project is undergoing a major rewrite, architectural decisions are sti
 
 ## Commercial Usage
 
-This project is licensed under the **AGPL-3.0**. This means if you include this editor in your own software and make it available to users over a network (SaaS), you must also make your software open source under the same license.
-
-**Need a commercial license?**
-
-If you want to use this editor in a proprietary application without open-sourcing your code, please [contact me](mailto:reshetov.art@gmail.com) for a commercial license.
+- **Exported emails:** HTML and JSON templates exported from Colspan belong to you and contain no vendor branding or watermarks under either license.
+- **Open source (`AGPL-3.0`):** Free for personal, internal, and commercial self-hosted use. If users interact with a modified version over a network, §13 requires you to prominently offer them the corresponding source of that version at no charge. Preserve the copyright, license, and attribution specified in [NOTICE](NOTICE) under §7(b). The embed footer is the default presentation. A prominent About entry is another option. Exact obligations depend on how the editor is modified, delivered, and integrated.
+- **Commercial license:** Available for proprietary editor modifications, embedding without AGPL-3.0 obligations, and agreed white-label, update, and support terms. [Contact me](mailto:reshetov.art@gmail.com?subject=Colspan%20commercial%20license) for details.
 
 ## License
 
-[AGPL-3.0](LICENSE)
+Licensed under [AGPL-3.0](LICENSE) with the additional attribution notice in [NOTICE](NOTICE).
 
 Copyright (c) 2022-present, Anton Reshetov.

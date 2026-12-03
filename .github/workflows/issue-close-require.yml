@@ -15,7 +15,7 @@ jobs:
       - name: need reproduction
         env:
           GH_TOKEN: ${{ github.token }}
-          INACTIVE_DAYS: 3
+          INACTIVE_DAYS: 14
           LABEL: need reproduction
           REPO: ${{ github.repository }}
         run: |
