@@ -1,0 +1,29 @@
+Colspan
+Copyright (c) 2022-present Anton Reshetov
+https://colspan.dev
+https://github.com/colspan-dev/colspan
+
+This software is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+See the LICENSE file for the full license text.
+
+Additional Attribution Notice (AGPL-3.0 Section 7(b))
+-----------------------------------------------------
+Under Section 7(b) of AGPL-3.0, any redistribution or network deployment of this
+software (including modified versions and embedded deployments under AGPL-3.0) must
+preserve existing copyright, license, and attribution notices in the editor user
+interface, including the compact "Colspan · License & source" attribution footer
+and license dialog shown in ?embed=1 mode.
+
+Exported Email Output
+---------------------
+HTML and editable JSON email templates created with Colspan belong entirely to the
+user, contain no vendor branding or watermarks, and are not subject to AGPL-3.0
+copyleft or attribution requirements.
+
+Commercial License
+------------------
+A separate commercial license is available for proprietary modifications, closed-source
+embedding without AGPL-3.0 copyleft obligations, and white-label deployments
+(removing the in-editor attribution notice).
+
+Contact: reshetov.art@gmail.com
