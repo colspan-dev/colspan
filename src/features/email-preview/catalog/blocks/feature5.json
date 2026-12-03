@@ -42,7 +42,7 @@
               {
                 "id": "zm56tK7v",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">BEFORE / AFTER</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Replace guesswork with visible structure.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">BEFORE / AFTER</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Replace guesswork with visible structure.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,22 +92,16 @@
                   22
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 50
             },
             "children": [
               {
                 "id": "6OB5WFT7",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#7A6558;font-size:13px\">WITHOUT A SYSTEM</span></strong></p><p><strong><span style=\"font-size:24px\">Every send starts over.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">× Rebuild common sections<br />× Find hierarchy by trial<br />× Discover limits at export</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#52525B;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">WITHOUT A SYSTEM</span></strong></p><p><strong><span style=\"font-size:24px\">Every send starts over.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">× Rebuild common sections<br />× Find hierarchy by trial<br />× Discover limits at export</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -136,22 +130,16 @@
                   22
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 50
             },
             "children": [
               {
                 "id": "3msE1Ei7",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:13px\">WITH A SYSTEM</span></strong></p><p><strong><span style=\"font-size:24px\">Each send starts ahead.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:14px\">✓ Reuse proven sections<br />✓ Edit a visible hierarchy<br />✓ Export the reviewed structure</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">WITH A SYSTEM</span></strong></p><p><strong><span style=\"font-size:24px\">Each send starts ahead.</span></strong></p><p><span style=\"color:#3F3F46;font-size:14px\">✓ Reuse proven sections<br />✓ Edit a visible hierarchy<br />✓ Export the reviewed structure</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

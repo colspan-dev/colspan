@@ -16,7 +16,7 @@
           20
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -41,24 +41,18 @@
                   8
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 20
             },
             "children": [
               {
                 "id": "jcr7-5Vv",
                 "type": "image",
-                "src": "img/catalog/products/headphones.png",
+                "src": "img/catalog/monochrome/products/headphones.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Orange over-ear headphones",
+                "alt": "Over-ear headphones",
                 "width": 105,
                 "spacing": {
                   "padding": [
@@ -88,24 +82,18 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 20
             },
             "children": [
               {
                 "id": "FD66wBZG",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/tote-bag.png",
+                "src": "img/catalog/monochrome/fashion-travel/tote-bag.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Orange tote bag",
+                "alt": "Tote bag",
                 "width": 105,
                 "spacing": {
                   "padding": [
@@ -144,7 +132,7 @@
               {
                 "id": "eh-2vEfK",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFB16F;font-size:12px\">THE EDIT</span></strong></p><p><strong><span style=\"color:#FFFFFF;font-size:24px\">Two useful things. One short list.</span></strong></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE EDIT</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:24px\">Two useful things. One short list.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -163,14 +151,14 @@
               {
                 "id": "IdFctHx3",
                 "type": "button",
-                "value": "<span style=\"color:#1F1712;font-size:15px\">Browse the edit</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Browse the edit</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FFFFFF",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

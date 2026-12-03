@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -50,7 +50,7 @@
               {
                 "id": "af-jXkbc",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">GUIDED BY THE MESSAGE</span></strong></p><p><strong><span style=\"font-size:31px\">Three rules the editor keeps visible.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">GUIDED BY THE MESSAGE</span></strong></p><p><strong><span style=\"font-size:31px\">Three rules the editor keeps visible.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -64,12 +64,13 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 12
               },
               {
                 "id": "zNC1Guet",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -79,9 +80,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -89,7 +90,7 @@
               {
                 "id": "upvtlwC-",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:19px\">Hierarchy stays explicit</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">The selected block, row, cell and atom remain understandable.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:19px\">Hierarchy stays explicit</span></strong><br /><span style=\"color:#52525B;font-size:13px\">The selected block, row, cell and atom remain understandable.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -103,12 +104,13 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               },
               {
                 "id": "kAEgnww6",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -118,9 +120,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -128,7 +130,7 @@
               {
                 "id": "GjvwIYa6",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:19px\">Changes stay local</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Edit the useful layer without rebuilding the surrounding email.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:19px\">Changes stay local</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Edit the useful layer without rebuilding the surrounding email.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -142,12 +144,13 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               },
               {
                 "id": "42L7UyhD",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -157,9 +160,9 @@
                     0
                   ],
                   "margin": [
-                    16,
+                    12,
                     0,
-                    16,
+                    12,
                     0
                   ]
                 }
@@ -167,7 +170,7 @@
               {
                 "id": "O0qkaElV",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:19px\">Output stays predictable</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">The reviewed structure is the structure that gets exported.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:19px\">Output stays predictable</span></strong><br /><span style=\"color:#52525B;font-size:13px\">The reviewed structure is the structure that gets exported.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -181,7 +184,8 @@
                     0,
                     0
                   ]
-                }
+                },
+                "paragraphSpacing": 0
               }
             ]
           },
@@ -196,22 +200,16 @@
                   8
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 38
             },
             "children": [
               {
                 "id": "JXfTAJYI",
                 "type": "image",
-                "src": "img/catalog/presenters/skincare-presenter.png",
+                "src": "img/catalog/monochrome/presenters/skincare-presenter.png",
                 "link": "https://colspan.dev/features",
                 "alt": "Presenter indicating a set of product capabilities",
                 "width": 245,

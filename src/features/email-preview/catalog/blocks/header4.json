@@ -42,7 +42,7 @@
               {
                 "id": "3KBRQAq_",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">THE WEEKEND PAIR</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:40px\">Move light. Land softly.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:15px\">A centered product-first hero with one clear destination.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE WEEKEND PAIR</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:40px\">Move light. Land softly.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:15px\">A lightweight everyday sneaker built for long walks and easy weekends.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,10 +61,10 @@
               {
                 "id": "s47El-fP",
                 "type": "image",
-                "src": "img/catalog/products/sneaker.png",
+                "src": "img/catalog/monochrome/presenters/sneaker-presenter.png",
                 "link": "https://colspan.dev/start",
-                "alt": "Orange and cream lifestyle sneaker",
-                "width": 310,
+                "alt": "Presenter showing the Weekend Pair sneaker",
+                "width": 228,
                 "spacing": {
                   "padding": [
                     16,
@@ -83,14 +83,14 @@
               {
                 "id": "tq4kP3MU",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Shop the pair</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Shop the pair</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

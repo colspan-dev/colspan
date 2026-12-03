@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "68pFlYxU",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">TRACKING #OR-592-184</span></strong></p><p><strong><span style=\"font-size:31px\">Your package is on the move.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Estimated delivery: Thursday, 6 August</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">TRACKING #OR-592-184</span></strong></p><p><strong><span style=\"font-size:31px\">Your package is on the move.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Estimated delivery: Thursday, 6 August</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -72,24 +72,18 @@
                   8
                 ]
               },
-              "backgroundColor": "#ffffff",
+              "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 32
             },
             "children": [
               {
                 "id": "GZrVRcqa",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/carry-on-suitcase.png",
+                "src": "img/catalog/monochrome/fashion-travel/carry-on-suitcase.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange carry-on suitcase",
+                "alt": "Carry-on suitcase",
                 "width": 120,
                 "spacing": {
                   "padding": [
@@ -140,23 +134,24 @@
                   10
                 ]
               },
-              "backgroundColor": "#ffffff",
+              "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 33,
-              "height": 112
+              "height": 112,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "U4PSDoft",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:14px\">01</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#1F1712;font-size:15px\">Confirmed</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:11px\">4 Aug · 09:12</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">01</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:15px\">Confirmed</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">4 Aug · 09:12</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -185,23 +180,24 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 33,
-              "height": 112
+              "height": 112,
+              "border": {
+                "top": {
+                  "width": 2,
+                  "style": "solid",
+                  "color": "#18181B"
+                }
+              }
             },
             "children": [
               {
                 "id": "-KhaQaFA",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:rgb(255, 107, 0);font-size:14px\"><strong>02</strong></span></p><p style=\"text-align:center\"><span style=\"color:rgb(31, 23, 18);font-size:15px\"><strong>In transit</strong></span></p><p style=\"text-align:center\"><span style=\"color:rgb(122, 101, 88);font-size:11px\">5 Aug · 14:40</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#3F3F46;font-size:14px\"><strong>02</strong></span></p><p style=\"text-align:center\"><span style=\"color:#18181B;font-size:15px\"><strong>In transit</strong></span></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">5 Aug · 14:40</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -230,23 +226,24 @@
                   10
                 ]
               },
-              "backgroundColor": "#ffffff",
+              "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 33,
-              "height": 112
+              "height": 112,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "knn3c3UQ",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:14px\">03</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#1F1712;font-size:15px\">Delivered</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:11px\">Expected 6 Aug</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:14px\">03</span></strong></p><p style=\"text-align:center\"><strong><span style=\"color:#18181B;font-size:15px\">Delivered</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:11px\">Expected 6 Aug</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -297,14 +294,14 @@
               {
                 "id": "bQJVMfco",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Track package</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Track package</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

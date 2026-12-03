@@ -43,7 +43,7 @@
               {
                 "id": "jwa-b8We",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:29px\">Choose how you want to begin.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">Two clear paths without turning the block into a full landing page.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:29px\">Choose how you want to begin.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">Two clear paths without turning the block into a full landing page.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -74,14 +74,14 @@
               {
                 "id": "dpM9KlW0",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Start free</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Start free</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -119,14 +119,14 @@
               {
                 "id": "GglarEDw",
                 "type": "button",
-                "value": "<span style=\"color:#1F1712;font-size:15px\">Book a demo</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Book a demo</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FFF3E6",
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -147,6 +147,28 @@
                     0,
                     0
                   ]
+                },
+                "border": {
+                  "top": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "right": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "bottom": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "left": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  }
                 }
               }
             ]

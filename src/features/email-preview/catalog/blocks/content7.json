@@ -42,7 +42,7 @@
               {
                 "id": "BiP9yJb7",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">A SIMPLE PROCESS</span></strong></p><p><strong><span style=\"font-size:31px\">From rough thought to useful draft.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">A SIMPLE PROCESS</span></strong></p><p><strong><span style=\"font-size:31px\">From rough thought to useful draft.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,22 +92,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "trfDWQ5D",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:30px\">01</span></strong></p><p><strong><span style=\"font-size:18px\">Frame it</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Write the real question before searching for the answer.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:30px\">01</span></strong></p><p><strong><span style=\"font-size:18px\">Frame it</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Write the real question before searching for the answer.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -136,22 +137,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "-WC2btDJ",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:30px\">02</span></strong></p><p><strong><span style=\"font-size:18px\">Shape it</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">Choose a clear order and remove the duplicate moves.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:30px\">02</span></strong></p><p><strong><span style=\"font-size:18px\">Shape it</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">Choose a clear order and remove the duplicate moves.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -180,22 +182,23 @@
                   18
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "left",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
-              "width": 33
+              "width": 33,
+              "border": {
+                "top": {
+                  "width": 1,
+                  "style": "solid",
+                  "color": "#D4D4D8"
+                }
+              }
             },
             "children": [
               {
                 "id": "bRmm9rD8",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:30px\">03</span></strong></p><p><strong><span style=\"font-size:18px\">Share it</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">End with a next step the reader can actually take.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:30px\">03</span></strong></p><p><strong><span style=\"font-size:18px\">Share it</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">End with a next step the reader can actually take.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

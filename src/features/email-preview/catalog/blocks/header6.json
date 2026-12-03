@@ -16,12 +16,12 @@
           30
         ]
       },
-      "backgroundColor": "#FF6B00",
+      "backgroundColor": "#18181B",
       "backgroundImage": {
-        "url": "img/catalog/backgrounds/gradient-orbs.png",
+        "url": "img/catalog/monochrome/backgrounds/brushed-metal-dark.png",
         "repeat": "no-repeat",
-        "size": "unset",
-        "position": "bottom"
+        "size": "cover",
+        "position": "center"
       }
     },
     "rows": [
@@ -56,7 +56,7 @@
               {
                 "id": "CzYxqrlH",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:13px\">LIVE DEMO / THURSDAY</span></strong></p><p><strong><span style=\"font-size:36px\">Hear the difference before we name it.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:15px\">The presenter demonstrates the product and points attention toward the launch message.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">LIVE DEMO / THURSDAY</span></strong></p><p><strong><span style=\"font-size:36px\">Hear the difference before we name it.</span></strong></p><p><span style=\"color:#E4E4E7;font-size:15px\">Join a live listening session and hear our compact wireless speaker in action.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -75,14 +75,14 @@
               {
                 "id": "FuuSpqrJ",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Reserve a place</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Reserve a place</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -120,9 +120,9 @@
               {
                 "id": "LA_0qSkx",
                 "type": "image",
-                "src": "img/catalog/presenters/speaker-presenter.png",
+                "src": "img/catalog/monochrome/presenters/speaker-presenter.png",
                 "link": "https://colspan.dev/start",
-                "alt": "Presenter demonstrating an orange wireless speaker",
+                "alt": "Presenter demonstrating a wireless speaker",
                 "spacing": {
                   "padding": [
                     0,

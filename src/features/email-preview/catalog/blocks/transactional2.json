@@ -16,7 +16,7 @@
           36
         ]
       },
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "Cs9YGMsV",
                 "type": "text",
-                "value": "<div style=\"color:#000000\"><p><span style=\"font-size:13px\"><strong>RECEIPT / 04 AUG 2026</strong></span></p><p><span style=\"font-size:31px\"><strong>Payment received.</strong></span></p><p><span style=\"font-size:14px\">Receipt #RC-7391 · Visa ending in 2048</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><span style=\"font-size:13px\"><strong>RECEIPT / 04 AUG 2026</strong></span></p><p><span style=\"font-size:31px\"><strong>Payment received.</strong></span></p><p><span style=\"font-size:14px\">Receipt #RC-7391 · Visa ending in 2048</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -74,7 +74,7 @@
               {
                 "id": "T5e456GX",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span style=\"font-size:12px\">TOTAL PAID</span><span><br /></span><span style=\"font-size:31px\"><strong>$248.00</strong></span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span style=\"font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">TOTAL PAID</span><span><br /></span><span style=\"font-size:31px\"><strong>$248.00</strong></span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -154,7 +154,7 @@
                       {
                         "id": "wOHYaMMb",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"font-size:13px\">Weekend kit</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"font-size:13px\">Weekend kit</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -185,7 +185,7 @@
                       {
                         "id": "Jucyvz7J",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$228.00</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$228.00</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -237,7 +237,7 @@
                       {
                         "id": "9O8uFIJk",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"font-size:13px\">Shipping</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"font-size:13px\">Shipping</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -268,7 +268,7 @@
                       {
                         "id": "hHHcv-iZ",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$12.00</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$12.00</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -320,7 +320,7 @@
                       {
                         "id": "0FrdbBqH",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"font-size:13px\">Tax</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"font-size:13px\">Tax</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -351,7 +351,7 @@
                       {
                         "id": "tPdHw2ow",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$8.00</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span style=\"font-size:13px\">$8.00</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -395,7 +395,7 @@
                       {
                         "id": "ksNY5FHr",
                         "type": "divider",
-                        "color": "#d6d6d6",
+                        "color": "#D4D4D8",
                         "height": 1,
                         "spacing": {
                           "padding": [
@@ -448,7 +448,7 @@
                       {
                         "id": "dLc-148S",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"font-size:13px\">Total</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"font-size:13px\">Total</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -479,7 +479,7 @@
                       {
                         "id": "WiJOCsLz",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><span style=\"font-size:13px\"><strong>$248.00</strong></span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><span style=\"font-size:13px\"><strong>$248.00</strong></span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -515,14 +515,14 @@
               {
                 "id": "Rw8PR51E",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Download receipt</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Download receipt</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

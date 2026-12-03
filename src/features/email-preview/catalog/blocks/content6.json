@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -41,24 +41,18 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 50
             },
             "children": [
               {
                 "id": "x438dJl8",
                 "type": "image",
-                "src": "img/catalog/devices/mechanical-keyboard.png",
+                "src": "img/catalog/monochrome/devices/mechanical-keyboard.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Orange mechanical keyboard",
+                "alt": "Mechanical keyboard",
                 "width": 150,
                 "spacing": {
                   "padding": [
@@ -90,7 +84,7 @@
               {
                 "id": "dwPYQxnq",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">01 / INPUT</span></strong></p><p><strong><span style=\"font-size:19px\">Make the frequent action feel obvious.</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">A compact lesson with one concrete example.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">01 / INPUT</span></strong></p><p><strong><span style=\"font-size:19px\">Make the frequent action feel obvious.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">A compact lesson with one concrete example.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -142,7 +136,7 @@
               {
                 "id": "JQRpFzd9",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">02 / FOCUS</span></strong></p><p><strong><span style=\"font-size:19px\">Remove one choice before adding another.</span></strong></p><p><span style=\"color:#7A6558;font-size:13px\">A second card that changes rhythm, not just media.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">02 / FOCUS</span></strong></p><p><strong><span style=\"font-size:19px\">Remove one choice before adding another.</span></strong></p><p><span style=\"color:#52525B;font-size:13px\">A second card that changes rhythm, not just media.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -171,24 +165,18 @@
                   12
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 50
             },
             "children": [
               {
                 "id": "sE-ARzi6",
                 "type": "image",
-                "src": "img/catalog/devices/gaming-mouse.png",
+                "src": "img/catalog/monochrome/devices/gaming-mouse.png",
                 "link": "https://colspan.dev/read",
-                "alt": "Orange gaming mouse",
+                "alt": "Gaming mouse",
                 "width": 145,
                 "spacing": {
                   "padding": [

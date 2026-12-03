@@ -16,7 +16,7 @@
           34
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "ETpBmbTv",
                 "type": "text",
-                "value": "<div style=\"color:#ffffff\"><p style=\"text-align:center\"><span style=\"color:rgb(255, 107, 0);font-size:31px\"><strong>Our Clients</strong></span></p><p style=\"text-align:center\"><span style=\"font-size:16px\">We’re trusted by well-known companies,<br />and here are some of them.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p style=\"text-align:center\"><span style=\"color:#E4E4E7;font-size:31px\"><strong>Brand directory</strong></span></p><p style=\"text-align:center\"><span style=\"font-size:16px\">A reference grid of recognizable wordmarks.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -113,15 +113,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -161,15 +155,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -235,15 +223,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -283,15 +265,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -378,15 +354,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -426,15 +396,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -500,15 +464,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },
@@ -548,15 +506,9 @@
                           8
                         ]
                       },
-                      "backgroundColor": "#302E2C",
+                      "backgroundColor": "#27272A",
                       "verticalAlign": "middle",
                       "horizontalAlign": "center",
-                      "borderRadius": {
-                        "topLeft": 16,
-                        "topRight": 16,
-                        "bottomRight": 16,
-                        "bottomLeft": 16
-                      },
                       "width": 50,
                       "height": 78
                     },

@@ -42,7 +42,7 @@
               {
                 "id": "bQp82CHO",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">SHOP BY USE</span></strong></p><p><strong><span style=\"font-size:31px\">Start with the part of the day.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">SHOP BY USE</span></strong></p><p><strong><span style=\"font-size:31px\">Start with the part of the day.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,15 +92,9 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 24,
               "height": 108
             },
@@ -108,9 +102,9 @@
               {
                 "id": "zTkbBE0o",
                 "type": "image",
-                "src": "img/catalog/devices/mechanical-keyboard.png",
+                "src": "img/catalog/monochrome/devices/mechanical-keyboard.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange mechanical keyboard",
+                "alt": "Mechanical keyboard",
                 "width": 120,
                 "spacing": {
                   "padding": [
@@ -142,7 +136,7 @@
               {
                 "id": "HPDhBJ4B",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Desk</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Keyboards, cameras and focus tools · 12 items</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Desk</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Keyboards, cameras and focus tools · 12 items</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -173,14 +167,14 @@
               {
                 "id": "0To58vcZ",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Browse desk</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Browse desk</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -237,15 +231,9 @@
                   10
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 24,
               "height": 108
             },
@@ -253,9 +241,9 @@
               {
                 "id": "s51Gqc5a",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/trench-coat.png",
+                "src": "img/catalog/monochrome/fashion-travel/trench-coat.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange trench coat",
+                "alt": "Trench coat",
                 "width": 72,
                 "spacing": {
                   "padding": [
@@ -287,7 +275,7 @@
               {
                 "id": "dL7dKIhG",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Between plans</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Layers, bags and travel pieces · 18 items</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Between plans</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Layers, bags and travel pieces · 18 items</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -318,14 +306,14 @@
               {
                 "id": "A4v7gjYo",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Browse travel</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Browse travel</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -375,15 +363,9 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 24,
               "height": 108
             },
@@ -391,9 +373,9 @@
               {
                 "id": "pS6b5QWm",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/puffer-jacket.png",
+                "src": "img/catalog/monochrome/fashion-travel/puffer-jacket.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange puffer jacket",
+                "alt": "Puffer jacket",
                 "width": 120,
                 "spacing": {
                   "padding": [
@@ -425,7 +407,7 @@
               {
                 "id": "w8CwvCPk",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:22px\">Everyday</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Simple upgrades for repeat use · 9 items</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:22px\">Everyday</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Simple upgrades for repeat use · 9 items</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -456,14 +438,14 @@
               {
                 "id": "NLDn7SPK",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Browse daily</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Browse daily</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

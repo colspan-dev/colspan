@@ -16,7 +16,7 @@
           40
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -42,7 +42,7 @@
               {
                 "id": "WdjplyFy",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">FROM THE EDITOR</span></strong></p><p><strong><span style=\"font-size:32px\">The detail worth carrying into the next draft.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">An editorial opening with a visible author, useful for columns, newsletters and expert commentary.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FROM THE EDITOR</span></strong></p><p><strong><span style=\"font-size:32px\">The detail worth carrying into the next draft.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">An editorial opening with a visible author, useful for columns, newsletters and expert commentary.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -61,7 +61,7 @@
               {
                 "id": "uHqgNoF1",
                 "type": "divider",
-                "color": "#FFD9B8",
+                "color": "#D4D4D8",
                 "height": 1,
                 "spacing": {
                   "padding": [
@@ -107,16 +107,10 @@
               {
                 "id": "qvjTzrBM",
                 "type": "image",
-                "src": "img/catalog/avatars/headphones-presenter-avatar.png",
+                "src": "img/catalog/monochrome/avatars/headphones-presenter-avatar.png",
                 "link": "https://colspan.dev/authors",
                 "alt": "Portrait of editorial author Amir Cole",
                 "width": 96,
-                "borderRadius": {
-                  "topLeft": 999,
-                  "topRight": 999,
-                  "bottomRight": 999,
-                  "bottomLeft": 999
-                },
                 "spacing": {
                   "padding": [
                     0,
@@ -147,7 +141,7 @@
               {
                 "id": "AsVEse-7",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"font-size:18px\">Amir Cole</span></strong><br /><span style=\"color:#FF6B00;font-size:13px\">EDITOR · PRODUCT &amp; CULTURE</span></p><p><span style=\"color:#7A6558;font-size:14px\">Writes about the small choices that make products easier to understand and remember.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"font-size:18px\">Amir Cole</span></strong><br /><span style=\"color:#3F3F46;font-size:13px\">EDITOR · PRODUCT &amp; CULTURE</span></p><p><span style=\"color:#52525B;font-size:14px\">Writes about the small choices that make products easier to understand and remember.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

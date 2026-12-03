@@ -17,7 +17,13 @@ const year = new Date().getFullYear()
       >Changelog</a>
     </div>
     <div class="leading-4">
-      ©{{ year }}&nbsp;•&nbsp;Anton Reshetov
+      ©{{ year }}&nbsp;•&nbsp;by
+      <a
+        class="text-muted-foreground hover:text-foreground"
+        href="https://mysigmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >MySigMail</a>
     </div>
   </div>
 </template>

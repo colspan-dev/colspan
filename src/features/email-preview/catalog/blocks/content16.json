@@ -42,7 +42,7 @@
               {
                 "id": "q1xBYVqH",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">THREE NOTES FROM THE FIELD</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:30px\">Different teams. One clear shift.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THREE NOTES FROM THE FIELD</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:30px\">Different teams. One clear shift.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -92,15 +92,9 @@
                   14
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 33
             },
             "children": [
@@ -128,16 +122,10 @@
                       {
                         "id": "h7-tyyeL",
                         "type": "image",
-                        "src": "img/catalog/avatars/travel-mug-presenter-avatar.png",
+                        "src": "img/catalog/monochrome/avatars/travel-mug-presenter-avatar.png",
                         "link": "https://colspan.dev/authors",
-                        "alt": "Portrait of customer Maya Chen",
+                        "alt": "Portrait of customer Daniel Brooks",
                         "width": 82,
-                        "borderRadius": {
-                          "topLeft": 999,
-                          "topRight": 999,
-                          "bottomRight": 999,
-                          "bottomLeft": 999
-                        },
                         "spacing": {
                           "padding": [
                             0,
@@ -182,14 +170,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "XjqKLJpg",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“We found the right starting point in minutes.”</span></strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“We found the right starting point in minutes.”</span></strong></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -203,7 +190,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -215,7 +203,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -234,14 +222,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "epajs8JX",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">Maya Chen<br />Product lead</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">Daniel Brooks<br />Product lead</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -255,7 +242,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -275,15 +263,9 @@
                   14
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 33
             },
             "children": [
@@ -311,16 +293,10 @@
                       {
                         "id": "Tdi45gT5",
                         "type": "image",
-                        "src": "img/catalog/avatars/skincare-presenter-avatar.png",
+                        "src": "img/catalog/monochrome/avatars/skincare-presenter-avatar.png",
                         "link": "https://colspan.dev/authors",
                         "alt": "Portrait of customer Sofia Reed",
                         "width": 82,
-                        "borderRadius": {
-                          "topLeft": 999,
-                          "topRight": 999,
-                          "bottomRight": 999,
-                          "bottomLeft": 999
-                        },
                         "spacing": {
                           "padding": [
                             0,
@@ -365,14 +341,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "4fvjDeNC",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“The structure made the feedback much sharper.”</span></strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“The structure made the feedback much sharper.”</span></strong></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -386,7 +361,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -398,7 +374,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -417,14 +393,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "umOzAdWE",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">Sofia Reed<br />Brand director</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">Sofia Reed<br />Brand director</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -438,7 +413,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -458,15 +434,9 @@
                   14
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "top",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 33
             },
             "children": [
@@ -494,16 +464,10 @@
                       {
                         "id": "MFjuGIuT",
                         "type": "image",
-                        "src": "img/catalog/avatars/speaker-presenter-avatar.png",
+                        "src": "img/catalog/monochrome/avatars/speaker-presenter-avatar.png",
                         "link": "https://colspan.dev/authors",
-                        "alt": "Portrait of customer Daniel Brooks",
+                        "alt": "Portrait of customer Maya Freeman",
                         "width": 82,
-                        "borderRadius": {
-                          "topLeft": 999,
-                          "topRight": 999,
-                          "bottomRight": 999,
-                          "bottomLeft": 999
-                        },
                         "spacing": {
                           "padding": [
                             0,
@@ -548,14 +512,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 120
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "5p0td6Xn",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“Our first review finally stayed on the message.”</span></strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:17px\">“Our first review finally stayed on the message.”</span></strong></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -569,7 +532,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }
@@ -581,7 +545,7 @@
                 "settings": {
                   "spacing": {
                     "padding": [
-                      10,
+                      12,
                       4,
                       0,
                       4
@@ -600,14 +564,13 @@
                       "spacing": {},
                       "backgroundColor": "transparent",
                       "verticalAlign": "top",
-                      "horizontalAlign": "center",
-                      "height": 44
+                      "horizontalAlign": "center"
                     },
                     "children": [
                       {
                         "id": "Q3o6n-Xa",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:13px\">Daniel Brooks<br />Creative lead</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:13px\">Maya Freeman<br />Creative lead</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -621,7 +584,8 @@
                             0,
                             0
                           ]
-                        }
+                        },
+                        "paragraphSpacing": 0
                       }
                     ]
                   }

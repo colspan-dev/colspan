@@ -180,7 +180,7 @@ export function useHeaderActions() {
 
     importStatus.value = 'error'
     importMessage.value
-      = 'Import failed. This file is not a valid Card template v1. The current template was not changed.'
+      = 'Import failed. This file is not a valid Colspan template v1. The current template was not changed.'
   }
 
   function onUndo() {

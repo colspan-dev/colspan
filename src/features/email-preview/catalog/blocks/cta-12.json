@@ -16,7 +16,7 @@
           32
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "XVSupRAC",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFB16F;font-size:13px\">FREE FIELD GUIDE / PDF</span></strong></p><p><strong><span style=\"color:#FFFFFF;font-size:31px\">A practical checklist for the next campaign.</span></strong></p><p><span style=\"color:#FFD9B8;font-size:15px\">A resource-first block that works without decorative imagery.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">FREE FIELD GUIDE / PDF</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:31px\">A practical checklist for the next campaign.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:15px\">A resource-first block that works without decorative imagery.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -64,23 +64,24 @@
           {
             "id": "C7oDDCnS",
             "settings": {
-              "spacing": {},
+              "spacing": {
+                "padding": [
+                  0,
+                  0,
+                  18,
+                  0
+                ]
+              },
               "backgroundColor": "#FFFFFF",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "width": 32
             },
             "children": [
               {
                 "id": "L1-mShjH",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:30px\">18</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:12px\">ACTIONABLE PAGES</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:30px\">18</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">ACTIONABLE PAGES</span></p></div>",
                 "spacing": {
                   "padding": [
                     18,
@@ -99,14 +100,14 @@
               {
                 "id": "VGUC756S",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Download guide</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Download guide</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -124,7 +125,7 @@
                   "margin": [
                     12,
                     12,
-                    18,
+                    0,
                     12
                   ]
                 }

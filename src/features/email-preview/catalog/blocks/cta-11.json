@@ -16,7 +16,7 @@
           54
         ]
       },
-      "backgroundColor": "#FFF3E6"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -42,38 +42,18 @@
               {
                 "id": "6HbFijHe",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">THE WEEKLY CIRCLE</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Good ideas get better in company.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:15px\">Join makers sharing useful work, honest notes and fresh references.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE WEEKLY CIRCLE</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Good ideas get better in company.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:15px\">Join makers sharing useful work, honest notes and fresh references.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
                     0,
-                    0,
+                    20,
                     0
                   ],
                   "margin": [
                     0,
                     0,
                     0,
-                    0
-                  ]
-                }
-              },
-              {
-                "id": "nwGZlm0N",
-                "type": "divider",
-                "color": "#FFD9B8",
-                "height": 1,
-                "spacing": {
-                  "padding": [
-                    0,
-                    0,
-                    0,
-                    0
-                  ],
-                  "margin": [
-                    18,
-                    0,
-                    18,
                     0
                   ]
                 }
@@ -81,14 +61,14 @@
               {
                 "id": "YA2fm2ye",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Join the community</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Join the community</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

@@ -16,7 +16,7 @@
           0
         ]
       },
-      "backgroundColor": "#1F1712"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -42,42 +42,35 @@
             "settings": {
               "spacing": {
                 "padding": [
+                  102,
                   0,
-                  0,
-                  0,
+                  102,
                   0
                 ]
               },
-              "backgroundColor": "transparent",
+              "backgroundColor": "#18181B",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 16,
-                "topRight": 16,
-                "bottomRight": 16,
-                "bottomLeft": 16
-              },
               "backgroundImage": {
-                "url": "img/catalog/backgrounds/gradient-ribbons.png",
+                "url": "img/catalog/monochrome/backgrounds/brushed-metal-dark.png",
                 "repeat": "no-repeat",
                 "size": "cover",
                 "position": "center"
               },
-              "width": 46,
-              "height": 250
+              "width": 46
             },
             "children": [
               {
                 "id": "pKAr_VcY",
                 "type": "button",
-                "value": "<span style=\"color:#1F1712;font-size:15px\">▶  Play 2:14</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">▶  Play 2:14</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FFFFFF",
+                "backgroundColor": "#FAFAFA",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -122,7 +115,7 @@
               {
                 "id": "KmDA4bNP",
                 "type": "text",
-                "value": "<div style=\"color:#FFFFFF\"><p><strong><span style=\"color:#FFB16F;font-size:13px\">2 MINUTE STORY</span></strong></p><p><strong><span style=\"color:#FFFFFF;font-size:31px\">See how the pieces come together.</span></strong></p><p><span style=\"color:#FFD9B8;font-size:15px\">A media-led CTA for demos and customer stories.</span></p></div>",
+                "value": "<div style=\"color:#FAFAFA\"><p><strong><span style=\"color:#E4E4E7;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">2 MINUTE STORY</span></strong></p><p><strong><span style=\"color:#FAFAFA;font-size:31px\">See how the pieces come together.</span></strong></p><p><span style=\"color:#D4D4D8;font-size:15px\">A media-led CTA for demos and customer stories.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -141,14 +134,14 @@
               {
                 "id": "yIfrAXSr",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Watch the film</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Watch the film</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#27272A",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -169,6 +162,28 @@
                     0,
                     0
                   ]
+                },
+                "border": {
+                  "top": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "right": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "bottom": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "left": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  }
                 }
               }
             ]

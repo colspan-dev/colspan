@@ -16,7 +16,7 @@
           34
         ]
       },
-      "backgroundColor": "#FFF9F3"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -50,7 +50,7 @@
               {
                 "id": "rl3vEwAz",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">THE EVERYDAY EDIT</span></strong></p><p><strong><span style=\"font-size:39px\">Three objects worth making room for.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">A collection-led opening with one promise and a visible range, not three competing cards.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE EVERYDAY EDIT</span></strong></p><p><strong><span style=\"font-size:39px\">Everyday essentials.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">A lightweight bomber and a refillable pump bottle for the everyday kit.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -69,14 +69,14 @@
               {
                 "id": "AdCGM8rW",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Explore the collection</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Explore the collection</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -112,24 +112,18 @@
                   10
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 25
             },
             "children": [
               {
                 "id": "NjwiNBsP",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/bomber-jacket.png",
+                "src": "img/catalog/monochrome/fashion-travel/bomber-jacket.png",
                 "link": "https://colspan.dev/start",
-                "alt": "Orange bomber jacket",
+                "alt": "Bomber jacket",
                 "width": 185,
                 "spacing": {
                   "padding": [
@@ -159,24 +153,18 @@
                   10
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 25
             },
             "children": [
               {
                 "id": "sCStaqOr",
                 "type": "image",
-                "src": "img/catalog/products/skincare-bottle.png",
+                "src": "img/catalog/monochrome/products/skincare-bottle.png",
                 "link": "https://colspan.dev/start",
-                "alt": "Orange skincare bottle",
+                "alt": "Skincare bottle",
                 "width": 165,
                 "spacing": {
                   "padding": [

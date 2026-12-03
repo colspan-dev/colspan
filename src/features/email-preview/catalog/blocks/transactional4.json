@@ -41,24 +41,18 @@
                   14
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 18,
-                "topRight": 18,
-                "bottomRight": 18,
-                "bottomLeft": 18
-              },
               "width": 42
             },
             "children": [
               {
                 "id": "A3SBy0xb",
                 "type": "image",
-                "src": "img/catalog/products/travel-mug.png",
+                "src": "img/catalog/monochrome/products/travel-mug.png",
                 "link": "https://colspan.dev/features",
-                "alt": "Orange travel mug",
+                "alt": "Travel mug",
                 "width": 190,
                 "spacing": {
                   "padding": [
@@ -117,7 +111,7 @@
                       {
                         "id": "XioyX_R-",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">DELIVERED TODAY</span></strong></p><p><strong><span style=\"font-size:32px\">Your order has arrived.</span></strong></p><p><span style=\"color:#7A6558;font-size:14px\">Left at the front desk at 14:32.</span></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">DELIVERED TODAY</span></strong></p><p><strong><span style=\"font-size:32px\">Your order has arrived.</span></strong></p><p><span style=\"color:#52525B;font-size:14px\">Left at the front desk at 14:32.</span></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -167,21 +161,15 @@
                           16
                         ]
                       },
-                      "backgroundColor": "#FFF3E6",
+                      "backgroundColor": "#F4F4F5",
                       "verticalAlign": "top",
-                      "horizontalAlign": "left",
-                      "borderRadius": {
-                        "topLeft": 14,
-                        "topRight": 14,
-                        "bottomRight": 14,
-                        "bottomLeft": 14
-                      }
+                      "horizontalAlign": "left"
                     },
                     "children": [
                       {
                         "id": "wbX8l5Dv",
                         "type": "text",
-                        "value": "<div style=\"color:#1F1712\"><p><span style=\"color:#7A6558;font-size:12px\">DELIVERY ADDRESS</span><br><strong>18 Market Street<br>Brooklyn, NY 11201</strong></p></div>",
+                        "value": "<div style=\"color:#18181B\"><p><span style=\"color:#52525B;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">DELIVERY ADDRESS</span><br><strong>18 Market Street<br>Brooklyn, NY 11201</strong></p></div>",
                         "spacing": {
                           "padding": [
                             0,
@@ -232,14 +220,14 @@
                       {
                         "id": "t7IgiGn4",
                         "type": "button",
-                        "value": "<span style=\"color:#FFFFFF;font-size:15px\">Report an issue</span>",
+                        "value": "<span style=\"color:#FAFAFA;font-size:15px\">Report an issue</span>",
                         "link": "https://colspan.dev/start",
-                        "backgroundColor": "#1F1712",
+                        "backgroundColor": "#18181B",
                         "borderRadius": {
-                          "topLeft": 10,
-                          "topRight": 10,
-                          "bottomRight": 10,
-                          "bottomLeft": 10
+                          "topLeft": 0,
+                          "topRight": 0,
+                          "bottomRight": 0,
+                          "bottomLeft": 0
                         },
                         "padding": [
                           13,

@@ -41,24 +41,18 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 18
             },
             "children": [
               {
                 "id": "dNk-hbxo",
                 "type": "image",
-                "src": "img/catalog/devices/mini-pc.png",
+                "src": "img/catalog/monochrome/devices/mini-pc.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Compact orange desktop computer",
+                "alt": "Compact desktop computer",
                 "width": 78,
                 "spacing": {
                   "padding": [
@@ -90,7 +84,7 @@
               {
                 "id": "IZlpqRps",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">DESKTOP APP · 4.2</span></strong></p><p><strong><span style=\"font-size:23px\">Keep the workspace one click away.</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">DESKTOP APP · 4.2</span></strong></p><p><strong><span style=\"font-size:23px\">Keep the workspace one click away.</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -121,14 +115,14 @@
               {
                 "id": "S3hXsFlB",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">macOS</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">macOS</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -166,14 +160,14 @@
               {
                 "id": "tORguqoq",
                 "type": "button",
-                "value": "<span style=\"color:#1F1712;font-size:15px\">Windows</span>",
+                "value": "<span style=\"color:#18181B;font-size:15px\">Windows</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FFD9B8",
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
@@ -194,6 +188,28 @@
                     0,
                     0
                   ]
+                },
+                "border": {
+                  "top": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "right": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "bottom": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  },
+                  "left": {
+                    "width": 1,
+                    "style": "solid",
+                    "color": "#71717A"
+                  }
                 }
               }
             ]

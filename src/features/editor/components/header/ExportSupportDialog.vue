@@ -33,8 +33,8 @@ function onOpenChange(open: boolean) {
       <DialogHeader class="text-center sm:text-center">
         <DialogTitle>Your email is ready 🎉</DialogTitle>
         <DialogDescription class="leading-6">
-          Card is free and open source. If it saves you time, support the project with a GitHub star
-          or a donation.
+          Colspan is free and open source. If it saves you time, support the project with a GitHub
+          star or a donation.
         </DialogDescription>
       </DialogHeader>
 
@@ -47,7 +47,7 @@ function onOpenChange(open: boolean) {
           @click="closeExportSupportDialog"
         >
           <Star class="fill-current" />
-          Star Card on GitHub
+          Star on GitHub
         </Button>
         <Button
           as="a"

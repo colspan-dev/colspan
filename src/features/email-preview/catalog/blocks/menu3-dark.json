@@ -16,7 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#222222"
+      "backgroundColor": "#18181B"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
                 "type": "image",
                 "src": "img/system/logos/logo-white.png",
                 "link": "https://example.com",
-                "alt": "Some alt",
+                "alt": "Colspan",
                 "width": 150,
                 "spacing": {
                   "margin": [
@@ -110,7 +110,7 @@
                         "type": "image",
                         "src": "img/system/social/menu/facebook-white.png",
                         "link": "https://example",
-                        "alt": "Some alt",
+                        "alt": "Facebook",
                         "width": 16,
                         "height": 16,
                         "spacing": {
@@ -145,7 +145,7 @@
                         "type": "image",
                         "src": "img/system/social/menu/twitter-x-white.png",
                         "link": "https://example",
-                        "alt": "Some alt",
+                        "alt": "X",
                         "width": 16,
                         "height": 16,
                         "spacing": {
@@ -180,7 +180,7 @@
                         "type": "image",
                         "src": "img/system/social/menu/instagram-white.png",
                         "link": "https://example",
-                        "alt": "Some alt",
+                        "alt": "Instagram",
                         "width": 16,
                         "height": 16,
                         "spacing": {

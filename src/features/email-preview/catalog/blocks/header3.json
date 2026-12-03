@@ -41,24 +41,18 @@
                   14
                 ]
               },
-              "backgroundColor": "#FF6B00",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "bottom",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 20,
-                "topRight": 20,
-                "bottomRight": 20,
-                "bottomLeft": 20
-              },
               "width": 42
             },
             "children": [
               {
                 "id": "f7G-pNNq",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/trench-coat.png",
+                "src": "img/catalog/monochrome/fashion-travel/trench-coat.png",
                 "link": "https://colspan.dev/start",
-                "alt": "Orange trench coat",
+                "alt": "Trench coat",
                 "width": 235,
                 "spacing": {
                   "padding": [
@@ -97,7 +91,7 @@
               {
                 "id": "GcUqSejt",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:13px\">THE LIGHT LAYER</span></strong></p><p><strong><span style=\"font-size:36px\">Built for the weather between plans.</span></strong></p><p><span style=\"color:#7A6558;font-size:15px\">A media-left opening with room for a concise product promise.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">THE LIGHT LAYER</span></strong></p><p><strong><span style=\"font-size:36px\">Built for the weather between plans.</span></strong></p><p><span style=\"color:#52525B;font-size:15px\">A media-left opening with room for a concise product promise.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -116,14 +110,14 @@
               {
                 "id": "NYZi5Zhe",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Explore the layer</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Explore the layer</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

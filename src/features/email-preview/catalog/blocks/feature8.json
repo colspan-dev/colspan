@@ -16,7 +16,7 @@
           24
         ]
       },
-      "backgroundColor": "#FFF3E6"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -43,7 +43,7 @@
               {
                 "id": "-B9mThms",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:27px\">BL</span></strong></p><p style=\"text-align:center\"><strong>Block library</strong><br /><span style=\"color:#7A6558;font-size:12px\">Useful starts</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:27px\">BL</span></strong></p><p style=\"text-align:center\"><strong>Block library</strong><br /><span style=\"color:#52525B;font-size:12px\">Useful starts</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -74,7 +74,7 @@
               {
                 "id": "4ZA182Yo",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:27px\">TR</span></strong></p><p style=\"text-align:center\"><strong>Visible tree</strong><br /><span style=\"color:#7A6558;font-size:12px\">Explicit layers</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:27px\">TR</span></strong></p><p style=\"text-align:center\"><strong>Visible tree</strong><br /><span style=\"color:#52525B;font-size:12px\">Explicit layers</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -105,7 +105,7 @@
               {
                 "id": "DHl9GyMB",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:27px\">PV</span></strong></p><p style=\"text-align:center\"><strong>Live preview</strong><br /><span style=\"color:#7A6558;font-size:12px\">Desktop + mobile</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:27px\">PV</span></strong></p><p style=\"text-align:center\"><strong>Live preview</strong><br /><span style=\"color:#52525B;font-size:12px\">Desktop + mobile</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -136,7 +136,7 @@
               {
                 "id": "gQY-3ufY",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:27px\">EX</span></strong></p><p style=\"text-align:center\"><strong>Safe export</strong><br /><span style=\"color:#7A6558;font-size:12px\">JSON + HTML</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:27px\">EX</span></strong></p><p style=\"text-align:center\"><strong>Safe export</strong><br /><span style=\"color:#52525B;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">JSON + HTML</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

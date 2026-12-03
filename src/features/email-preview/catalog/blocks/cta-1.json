@@ -16,7 +16,7 @@
           22
         ]
       },
-      "backgroundColor": "#FFF3E6"
+      "backgroundColor": "#FFFFFF"
     },
     "rows": [
       {
@@ -41,24 +41,18 @@
                   8
                 ]
               },
-              "backgroundColor": "#FFD9B8",
+              "backgroundColor": "#E4E4E7",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 14,
-                "topRight": 14,
-                "bottomRight": 14,
-                "bottomLeft": 14
-              },
               "width": 20
             },
             "children": [
               {
                 "id": "mC7J3Pn3",
                 "type": "image",
-                "src": "img/catalog/products/travel-mug.png",
+                "src": "img/catalog/monochrome/products/travel-mug.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Orange insulated travel mug",
+                "alt": "Insulated travel mug",
                 "width": 92,
                 "spacing": {
                   "padding": [
@@ -90,7 +84,7 @@
               {
                 "id": "pCyXMyDz",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#FF6B00;font-size:12px\">READY TO SHIP</span></strong></p><p><strong><span style=\"font-size:22px\">Travel mug · Sand</span></strong><br /><span style=\"color:#7A6558;font-size:13px\">Keeps the next cup close.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:12px;font-family:Courier New, monospace;letter-spacing:0.04em\">READY TO SHIP</span></strong></p><p><strong><span style=\"font-size:22px\">Travel mug · Steel</span></strong><br /><span style=\"color:#52525B;font-size:13px\">Keeps the next cup close.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -121,7 +115,7 @@
               {
                 "id": "6sHma63z",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:right\"><strong><span style=\"font-size:23px\">$28</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:right\"><strong><span style=\"font-size:23px\">$28</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -140,14 +134,14 @@
               {
                 "id": "ErHj_IAL",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Add to cart</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Add to cart</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#FF6B00",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,

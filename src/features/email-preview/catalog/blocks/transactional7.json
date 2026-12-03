@@ -42,7 +42,7 @@
               {
                 "id": "fr1cojSg",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"color:#FF6B00;font-size:13px\">VERIFY YOUR EMAIL</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Enter this one-time code.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:14px\">Use it to finish signing in. The code expires in 10 minutes.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">VERIFY YOUR EMAIL</span></strong></p><p style=\"text-align:center\"><strong><span style=\"font-size:31px\">Enter this one-time code.</span></strong></p><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:14px\">Use it to finish signing in. The code expires in 10 minutes.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -85,15 +85,9 @@
             "id": "tsmCUQG9",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -101,7 +95,7 @@
               {
                 "id": "3UEPYWWR",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">4</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">4</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -123,15 +117,9 @@
             "id": "cCYKJIUX",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -139,7 +127,7 @@
               {
                 "id": "DpZ143Qw",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">8</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">8</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -161,15 +149,9 @@
             "id": "XdU9Brs0",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -177,7 +159,7 @@
               {
                 "id": "pLbZnrRT",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">2</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">2</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -199,15 +181,9 @@
             "id": "nFXIZ_v_",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -215,7 +191,7 @@
               {
                 "id": "YuTvJ15W",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">9</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">9</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -237,15 +213,9 @@
             "id": "eRzgeBDk",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -253,7 +223,7 @@
               {
                 "id": "ovhagGe9",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">1</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">1</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -275,15 +245,9 @@
             "id": "w-8M5bvU",
             "settings": {
               "spacing": {},
-              "backgroundColor": "#FFF3E6",
+              "backgroundColor": "#F4F4F5",
               "verticalAlign": "middle",
               "horizontalAlign": "center",
-              "borderRadius": {
-                "topLeft": 12,
-                "topRight": 12,
-                "bottomRight": 12,
-                "bottomLeft": 12
-              },
               "width": 16,
               "height": 62
             },
@@ -291,7 +255,7 @@
               {
                 "id": "BSUJjwmI",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">6</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><strong><span style=\"font-size:25px\">6</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -342,7 +306,7 @@
               {
                 "id": "VAH7jbNz",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p style=\"text-align:center\"><span style=\"color:#7A6558;font-size:12px\">Never share this code with anyone, including support.</span></p></div>",
+                "value": "<div style=\"color:#18181B\"><p style=\"text-align:center\"><span style=\"color:#52525B;font-size:12px\">Never share this code with anyone, including support.</span></p></div>",
                 "spacing": {
                   "padding": [
                     0,

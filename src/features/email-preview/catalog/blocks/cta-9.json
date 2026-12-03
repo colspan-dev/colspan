@@ -48,9 +48,9 @@
               {
                 "id": "RT1qrGOJ",
                 "type": "image",
-                "src": "img/catalog/fashion-travel/puffer-jacket.png",
+                "src": "img/catalog/monochrome/fashion-travel/puffer-jacket.png",
                 "link": "https://colspan.dev/catalog",
-                "alt": "Orange puffer jacket",
+                "alt": "Puffer jacket",
                 "spacing": {
                   "padding": [
                     0,
@@ -88,7 +88,7 @@
               {
                 "id": "tBb48pb4",
                 "type": "text",
-                "value": "<div style=\"color:#1F1712\"><p><strong><span style=\"color:#5A2B0A;font-size:13px\">48 HOURS ONLY</span></strong></p><p><strong><span style=\"font-size:30px\">Take 20% off the layer everyone wants.</span></strong></p><p><span style=\"color:#5A2B0A;font-size:14px\">Use code</span> <strong><span style=\"font-size:18px\">WARM20</span></strong></p></div>",
+                "value": "<div style=\"color:#18181B\"><p><strong><span style=\"color:#3F3F46;font-size:13px;font-family:Courier New, monospace;letter-spacing:0.04em\">48 HOURS ONLY</span></strong></p><p><strong><span style=\"font-size:30px\">Take 20% off the layer everyone wants.</span></strong></p><p><span style=\"color:#3F3F46;font-size:14px\">Use code</span> <strong><span style=\"font-size:18px\">WARM20</span></strong></p></div>",
                 "spacing": {
                   "padding": [
                     0,
@@ -107,14 +107,14 @@
               {
                 "id": "BKOyvtyT",
                 "type": "button",
-                "value": "<span style=\"color:#FFFFFF;font-size:15px\">Apply the offer</span>",
+                "value": "<span style=\"color:#FAFAFA;font-size:15px\">Apply the offer</span>",
                 "link": "https://colspan.dev/start",
-                "backgroundColor": "#1F1712",
+                "backgroundColor": "#18181B",
                 "borderRadius": {
-                  "topLeft": 10,
-                  "topRight": 10,
-                  "bottomRight": 10,
-                  "bottomLeft": 10
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomRight": 0,
+                  "bottomLeft": 0
                 },
                 "padding": [
                   13,
