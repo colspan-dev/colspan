@@ -8,11 +8,13 @@ See the LICENSE file for the full license text.
 
 Additional Attribution Notice (AGPL-3.0 Section 7(b))
 -----------------------------------------------------
-Under Section 7(b) of AGPL-3.0, any redistribution or network deployment of this
-software (including modified versions and embedded deployments under AGPL-3.0) must
-preserve existing copyright, license, and attribution notices in the editor user
-interface, including the compact "Colspan · License & source" attribution footer
-and license dialog shown in ?embed=1 mode.
+Under Section 7(b) of AGPL-3.0, the following condition applies to the material
+in src/features/editor/components/sidebar/EmbedAttributionFooter.vue for which
+Anton Reshetov holds copyright. Preserve the copyright notice naming Anton
+Reshetov, the AGPL-3.0 license notice, and the attribution identifying the
+original editor as Colspan in the Appropriate Legal Notices of interactive
+interfaces containing that material. The notices may be presented through any
+convenient, prominently visible interface feature, such as an About menu item.
 
 Exported Email Output
 ---------------------
@@ -22,8 +24,7 @@ copyleft or attribution requirements.
 
 Commercial License
 ------------------
-A separate commercial license is available for proprietary modifications, closed-source
-embedding without AGPL-3.0 copyleft obligations, and white-label deployments
-(removing the in-editor attribution notice).
+A separate commercial license is available for proprietary modifications,
+embedding without AGPL-3.0 obligations, and full white-label terms by agreement.
 
 Contact: reshetov.art@gmail.com

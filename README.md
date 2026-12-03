@@ -106,8 +106,8 @@ If Colspan saves you time, starring the repository ⭐ or supporting development
 ## Commercial Usage
 
 - **Exported emails:** HTML and JSON templates exported from Colspan belong to you and contain no vendor branding or watermarks under either license.
-- **Open source (`AGPL-3.0`):** Free for personal, internal, and commercial self-hosted use. If you modify Colspan and make a modified version available to users over a network, AGPL-3.0 (§13) requires making the source code of your modified version available to those users. In embedded mode (`?embed=1`), you must also keep the `Colspan · License & source` attribution notice visible (see [NOTICE](NOTICE) under AGPL-3.0 §7(b)). Exact obligations for a specific product architecture depend on your modifications and how components are delivered and integrated — consult legal counsel if needed.
-- **Commercial license:** Available for closed-source modifications, proprietary embedding without AGPL-3.0 copyleft obligations, white-label deployments (removing the in-editor attribution), and agreed update/support terms. [Contact me](mailto:reshetov.art@gmail.com?subject=Colspan%20commercial%20license) for details.
+- **Open source (`AGPL-3.0`):** Free for personal, internal, and commercial self-hosted use. If users interact with a modified version over a network, §13 requires you to prominently offer them the corresponding source of that version at no charge. Preserve the copyright, license, and attribution specified in [NOTICE](NOTICE) under §7(b). The embed footer is the default presentation. A prominent About entry is another option. Exact obligations depend on how the editor is modified, delivered, and integrated.
+- **Commercial license:** Available for proprietary editor modifications, embedding without AGPL-3.0 obligations, and agreed white-label, update, and support terms. [Contact me](mailto:reshetov.art@gmail.com?subject=Colspan%20commercial%20license) for details.
 
 ## License
 

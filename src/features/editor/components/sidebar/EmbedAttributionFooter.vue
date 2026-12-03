@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// See NOTICE at the repository root for the additional attribution term for this component.
 import { version } from '#/package.json'
 import { ref } from 'vue'
 import { Button } from '@/shared/ui/button'
