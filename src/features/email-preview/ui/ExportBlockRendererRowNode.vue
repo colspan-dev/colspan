@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import type { Atom, CellNode, RowNode } from '@/entities/block'
-import { MButton, MColumn, MHr, MImg, MLink, MRow } from '@mysigmail/vue-email-components'
+import type { Atom, ButtonAtom, CellNode, RowNode } from '@/entities/block'
+import { MColumn, MHr, MImg, MLink, MRow } from '@mysigmail/vue-email-components'
 import {
   hasPositiveBorderRadius,
+  parseEmailColor,
   resolveBorderRadiusStyle,
   resolveOpacityStyle,
+  resolveOpaqueEmailColor,
 } from '@/entities/style'
 import { sanitizeButtonEditorHtml } from '@/entities/template'
 import { resolveBorderStyle } from '@/features/email-preview/lib/resolve-border-style'
@@ -19,23 +21,20 @@ interface Props {
 
 const props = defineProps<Props>()
 
-function tupleToCss(value?: [number, number, number, number]) {
+function tupleToCss(value?: readonly [number, number, number, number]) {
   if (!value || value.length !== 4)
     return undefined
 
   return `${value[0]}px ${value[1]}px ${value[2]}px ${value[3]}px`
 }
 
-function atomSpacingStyle(atom: Atom, options: { includePadding?: boolean } = {}): CSSProperties {
+function atomSpacingStyle(atom: Atom): CSSProperties {
   const style: CSSProperties = {}
   const spacing = atom.spacing
 
   const margin = tupleToCss(spacing?.margin)
   if (margin)
     style.margin = margin
-
-  if (options.includePadding === false)
-    return style
 
   const padding = tupleToCss(spacing?.padding)
   if (padding)
@@ -44,20 +43,39 @@ function atomSpacingStyle(atom: Atom, options: { includePadding?: boolean } = {}
   return style
 }
 
-function buttonStyle(atom: Extract<Atom, { type: 'button' }>): CSSProperties {
-  const padding = tupleToCss(atom.spacing?.padding) || tupleToCss(atom.padding)
+function buttonPadding(atom: ButtonAtom) {
+  const [top, right, bottom, left] = atom.spacing?.padding || atom.padding
+  return [Math.max(0, top), Math.max(0, right), Math.max(0, bottom), Math.max(0, left)] as const
+}
+
+function buttonWrapperStyle(atom: ButtonAtom): CSSProperties {
+  const margin = atom.spacing?.margin
 
   return {
-    backgroundColor: atom.backgroundColor,
+    ...nestedRowWrapperStyle(),
+    margin: margin?.some(value => value < 0) ? tupleToCss(margin) : undefined,
+  }
+}
+
+function buttonWrapperPadding(atom: ButtonAtom) {
+  const margin = atom.spacing?.margin
+  return margin?.every(value => value >= 0) ? tupleToCss(margin) : undefined
+}
+
+function buttonCellStyle(atom: ButtonAtom): CSSProperties {
+  return {
+    padding: tupleToCss(buttonPadding(atom)),
+    backgroundColor:
+      parseEmailColor(atom.backgroundColor)?.alpha === 0 ? 'transparent' : atom.backgroundColor,
     borderRadius: resolveBorderRadiusStyle(atom.borderRadius),
-    ...(padding ? { padding } : {}),
-    display: 'inline-block',
-    textDecoration: 'none',
-    textAlign: 'center',
-    cursor: 'pointer',
     opacity: resolveOpacityStyle(atom.opacity),
     ...resolveBorderStyle(atom.border),
   }
+}
+
+function buttonCellBgcolor(atom: ButtonAtom) {
+  const color = parseEmailColor(atom.backgroundColor)
+  return color?.alpha === 1 ? resolveOpaqueEmailColor(atom.backgroundColor) : undefined
 }
 
 function imageStyle(
@@ -363,18 +381,47 @@ function atomWrapperClass(atom: Atom) {
             <div v-html="renderTextAtomHtml(child) || '&nbsp;'" />
           </EmailTextBox>
 
-          <div
+          <MRow
             v-else-if="child.type === 'button'"
             :class="atomWrapperClass(child)"
-            :style="atomSpacingStyle(child, { includePadding: false })"
+            :style="buttonWrapperStyle(child)"
           >
-            <MButton
-              :href="child.link"
-              :style="buttonStyle(child)"
+            <MColumn
+              :align="cell.settings.horizontalAlign || 'left'"
+              :style="{
+                padding: buttonWrapperPadding(child),
+                textAlign: cell.settings.horizontalAlign || 'left',
+              }"
             >
-              <span v-html="sanitizeButtonEditorHtml(child.value) || '&nbsp;'" />
-            </MButton>
-          </div>
+              <table
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                style="display: inline-table; max-width: 100%; vertical-align: top"
+              >
+                <tbody>
+                  <tr>
+                    <MColumn
+                      align="center"
+                      :bgcolor="buttonCellBgcolor(child)"
+                      :style="buttonCellStyle(child)"
+                    >
+                      <a
+                        :href="child.link"
+                        target="_blank"
+                        style="display: block; text-decoration: none; text-align: center"
+                      >
+                        <span style="display: inline-block; max-width: 100%; line-height: 120%">
+                          <span v-html="sanitizeButtonEditorHtml(child.value) || '&nbsp;'" />
+                        </span>
+                      </a>
+                    </MColumn>
+                  </tr>
+                </tbody>
+              </table>
+            </MColumn>
+          </MRow>
 
           <div
             v-else-if="child.type === 'divider'"
@@ -406,6 +453,8 @@ function atomWrapperClass(atom: Atom) {
               <MImg
                 :src="child.src"
                 :alt="child.alt"
+                :width="child.width"
+                :height="child.height"
                 :style="imageStyle(child, cell.settings.horizontalAlign)"
               />
             </MLink>
@@ -416,11 +465,10 @@ function atomWrapperClass(atom: Atom) {
       <MColumn
         v-if="shouldRenderSpacer(cellIndex, row.cells.length, row.settings.gap)"
         :class="spacerClass(row.cells, cellIndex, row)"
+        :width="normalizeGap(row.settings.gap)"
         :style="spacerStyle(row.settings.gap)"
         aria-hidden="true"
-      >
-        &nbsp;
-      </MColumn>
+      />
     </template>
   </MRow>
 </template>

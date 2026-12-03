@@ -167,7 +167,10 @@ describe('strict v1 per-corner radius', () => {
       setup: () => () => h(BlockRenderer, { id: 'component', index: 0, block }),
     })
     const ExportRoot = defineComponent({ setup: () => () => h(ExportBlockRenderer, { block }) })
-    for (const html of [renderEmailHtml(PreviewRoot), renderEmailHtml(ExportRoot)]) {
+    for (const [kind, html] of [
+      ['preview', renderEmailHtml(PreviewRoot)],
+      ['export', renderEmailHtml(ExportRoot)],
+    ] as const) {
       const document = new DOMParser().parseFromString(html, 'text/html')
       const radiusOwners = Array.from(
         document.querySelectorAll<HTMLElement>('[style*="border-radius"]'),
@@ -178,9 +181,10 @@ describe('strict v1 per-corner radius', () => {
       const rowOwner = findOwner('17px 18px 19px 20px')
       const cellOwner = findOwner('1px 2px 3px 4px')
       const textOwner = findOwner('21px 22px 23px 24px')
-      const buttonOwner = document.querySelector<HTMLAnchorElement>(
+      const buttonLink = document.querySelector<HTMLAnchorElement>(
         'a[href="https://radius-button.test"]',
       )!
+      const buttonOwner = kind === 'preview' ? buttonLink : buttonLink.closest('td')!
       const imageOwner = document.querySelector<HTMLImageElement>('img[alt="Radius image"]')!
       expect(blockOwner.tagName).toBe('TABLE')
       expect(rowOwner.tagName).toBe('TABLE')
@@ -191,7 +195,9 @@ describe('strict v1 per-corner radius', () => {
       expect(textOwner.style.overflow).toBe('hidden')
       expect(buttonOwner.style.borderRadius).toBe('5px 6px 7px 8px')
       expect(imageOwner.style.borderRadius).toBe('9px 10px 11px 12px')
-      expect(buttonOwner.parentElement!.style.borderRadius).toBe('')
+      expect((kind === 'preview' ? buttonLink.parentElement : buttonLink)!.style.borderRadius).toBe(
+        '',
+      )
       expect(imageOwner.parentElement!.style.borderRadius).toBe('')
     }
   })

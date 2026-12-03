@@ -11,6 +11,7 @@ import {
   parseTemplateExportJson,
   parseTemplateExportPayload,
 } from '@/entities/template'
+import { resolveEmailAssetUrls } from '@/features/email-preview/lib/email-asset-urls'
 import { addEmailColorFallbacksToHtml } from '@/features/email-preview/lib/email-color-fallback'
 import EmailExportDocument from '@/features/email-preview/ui/EmailExportDocument.vue'
 import { clone } from '@/shared/lib/clone'
@@ -93,6 +94,8 @@ function _createTemplateIO() {
   function exportTemplateHtml() {
     const componentsSnapshot = clone(installed.value)
     const generalSnapshot = clone(general)
+    const editorBaseUrl = new URL(import.meta.env.BASE_URL, document.baseURI)
+    resolveEmailAssetUrls(componentsSnapshot, generalSnapshot, editorBaseUrl)
 
     const ExportRoot = defineComponent({
       name: 'TemplateExportRoot',

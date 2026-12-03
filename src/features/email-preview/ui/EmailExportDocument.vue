@@ -59,7 +59,10 @@ function isCanvasBlockInstance(component: CanvasBlockInstance): component is Can
     </MHead>
     <MPreview :text="general.previewText" />
     <MBody :style="bodyStyle">
-      <MContainer :style="container">
+      <MContainer
+        :width="EMAIL_TEMPLATE_WIDTH"
+        :style="container"
+      >
         <template
           v-for="component in components"
           :key="component.id"
